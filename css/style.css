@@ -221,7 +221,7 @@
         #panel-header                   { background: #FFFFFF; border-bottom: 1px solid var(--pb2); padding: 32px 28px 24px; }
         #panel-header::after            { display: none; }
         #panel-header p                 { color: var(--pm); font-size: 0.65rem; letter-spacing: 4px; margin-top: 14px; }
-        .hotel-logo-img                 { width: 200px; height: auto; border-radius: 0; border: none; margin: 0 auto; }
+        .hotel-logo-img                 { width: 240px; max-width: 100%; height: auto; border-radius: 0; border: none; margin: 0 auto; }
 
         /* Lang switcher */
         #lang-switcher                  { background: #F0F0F0; border-bottom: 1px solid var(--pb2); }
@@ -311,7 +311,7 @@
         }
         #splash::before { content: ""; position: absolute; inset: 0; background: #ffffff; animation: splashBg 3.2s linear forwards; }
         #splash img {
-            position: relative; width: 160px; height: auto;
+            position: relative; width: min(270px, 72vw); height: auto;
             animation: splashLogo 4s ease both;
         }
         #splash-tagline {

@@ -133,7 +133,7 @@ function renderHotelInfo(lang) {
     const el = document.getElementById("panel-tab-hotel");
     el.innerHTML = `
         <div style="padding:0 0 20px">
-            <img src="img/logo-hotel.png" style="width:100%;height:auto;display:block;object-fit:contain">
+            <img src="img/logo-hotel-completo.png" alt="Soul Art Hotel – Design Experience" style="width:100%;height:auto;display:block;object-fit:contain">
         </div>
 
         <div style="display:flex;justify-content:center;gap:8px;padding:0 0 20px">

@@ -27,8 +27,6 @@ for font in sorted((ROOT / "fonts").glob("*.woff2")):
 if "../fonts/" in css:
     raise SystemExit("ERRORE: un carattere in css/style.css non è stato incorporato")
 html = html.replace('<link rel="stylesheet" href="css/style.css" />', "<style>" + css + "</style>")
-logo = base64.b64encode((ROOT / "img/logo-hotel.png").read_bytes()).decode()
-html = html.replace('src="img/logo-hotel.png"', 'src="data:image/png;base64,' + logo + '"')
 for path in JS_FILES[:-1]:
     html = html.replace('<script src="' + path + '"></script>', "")
 # Il file singolo non ha la cartella img/: le miniature dei segnaposto vanno incorporate (app.js usa THUMBS_INLINE)
@@ -37,6 +35,10 @@ thumbs = {p.stem: "data:image/jpeg;base64," + base64.b64encode(p.read_bytes()).d
 thumbs_js = "const THUMBS_INLINE = " + json.dumps(thumbs) + ";"
 combined = "\n\n".join([read(path) for path in JS_FILES[:-1]] + [thumbs_js, read(JS_FILES[-1])])
 html = html.replace('<script src="js/app.js"></script>', "<script>" + combined + "</script>")
+# I loghi compaiono sia in index.html sia nei JS: si incorporano dopo aver unito tutto
+for name in ("logo-hotel.png", "logo-hotel-completo.png"):
+    logo = base64.b64encode((ROOT / "img" / name).read_bytes()).decode()
+    html = html.replace('src="img/' + name + '"', 'src="data:image/png;base64,' + logo + '"')
 # Il file singolo si apre anche senza server: il Service Worker non avrebbe senso
 html = re.sub(r"<script>\s*// Registra il Service Worker.*?</script>", "", html, flags=re.DOTALL)
 
