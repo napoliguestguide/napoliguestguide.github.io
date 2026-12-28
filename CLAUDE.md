@@ -1,7 +1,9 @@
 # Soul Art Hotel – Guest Guide
 
 PWA interattiva per ospiti dell'hotel: mappa Leaflet di Napoli con POI, trasporti e info hotel.
-**GitHub Pages:** https://rasma87.github.io/mappa-hotel/
+**GitHub Pages:** https://napoliguestguide.github.io/  
+**Repository:** `napoliguestguide/napoliguestguide.github.io`, ramo `master`  
+**Vecchio indirizzo:** `rasma87/mappa-hotel` (rasma87.github.io/mappa-hotel) è solo un ponte che rimanda qui: non toccarlo.
 
 ---
 
@@ -43,7 +45,7 @@ Il progetto viene modificato da più posti: PC di casa, PC dell'albergo, session
 
 ### Sessioni cloud (lavoro con il PC spento)
 
-- L'utente le apre dall'app Claude (sezione **Code**) o da claude.ai/code, scegliendo il repository `rasma87/mappa-hotel`.
+- L'utente le apre dall'app Claude (sezione **Code**) o da claude.ai/code, scegliendo il repository `napoliguestguide/napoliguestguide.github.io`.
 - Non c'è un'anteprima da guardare: **prima di pubblicare eseguire `node tools/smoke-test.mjs`**, che apre la guida in Chrome headless (`CHROME_PATH`) e controlla segnaposto, foto, schede, lingue, pannelli e file unico. Deve finire con "TUTTO OK".
 - Se il test dice che Leaflet non si carica, la rete dell'ambiente blocca unpkg.com: dirlo all'utente invece di pubblicare alla cieca.
 - Le animazioni CSS non avanzano in una scheda non visibile: le prove sui tempi si fanno in Chrome headless, non nel riquadro del browser.
@@ -62,7 +64,7 @@ node tools/smoke-test.mjs
 git add -A && git commit -m "descrizione" && git push origin master
 ```
 
-**GitHub Pages** aggiorna in ~1 min dopo il push. Per verificare che sia online: `curl -s https://rasma87.github.io/mappa-hotel/sw.js | grep CACHE_VERSION`.
+**GitHub Pages** aggiorna in ~1 min dopo il push. Per verificare che sia online: `curl -s https://napoliguestguide.github.io/sw.js | grep CACHE_VERSION`.
 
 ---
 
@@ -195,7 +197,7 @@ Su telefono zoom e "i" si nascondono mentre è aperto un pannello (Hotel, Luoghi
 ## Art Resort Galleria Umberto ("AR", cartella `ar/`)
 
 - Guida separata dal Soul Art, scelta dell'utente per non andare in conflitto: **una modifica all'AR si fa solo dentro `ar/`, una al Soul Art solo fuori da `ar/`**. Le due copie non condividono file.
-- Link: https://rasma87.github.io/mappa-hotel/ar/
+- Link: https://napoliguestguide.github.io/ar/
 - Stessa struttura del Soul Art (`ar/index.html`, `ar/js/`, `ar/css/`, `ar/img/`, `ar/fonts/`, `ar/sw.js`, `ar/manifest.json`). Dati dell'hotel in `ar/js/data-hotels.js`.
 - Service Worker suo: `ar/sw.js`, cache `artresort-v<N>`, con il suo `CACHE_VERSION` (da aumentare quando si cambiano JS o CSS dell'AR). Il SW del Soul Art usa `soulart-v<N>`, ignora gli indirizzi `/ar/` e ognuno cancella solo le proprie cache vecchie: non toccare queste regole, altrimenti una guida svuota la cache dell'altra.
 - Niente file unico per l'AR (build.py e la prova automatica sono del Soul Art): prima di pubblicare l'AR aprirla in Chrome headless (Playwright) e guardarla.
@@ -207,7 +209,7 @@ Su telefono zoom e "i" si nascondono mentre è aperto un pannello (Hotel, Luoghi
 
 ## Pagina di lavoro con lo switch (`scegli.html`)
 
-- https://rasma87.github.io/mappa-hotel/scegli.html — solo per Raffaele, non collegata dalle guide (meta `noindex`): in alto uno switch Soul Art / Art Resort, sotto la guida scelta a tutto schermo (due `iframe`, ognuno con la sua guida: passando dall'una all'altra si ritrova il punto in cui si era). Ricorda l'ultima scelta (`localStorage` "guida-scelta"); `#ar` o `#soul` in fondo al link la forzano.
+- https://napoliguestguide.github.io/scegli.html — solo per Raffaele, non collegata dalle guide (meta `noindex`): in alto uno switch Soul Art / Art Resort, sotto la guida scelta a tutto schermo (due `iframe`, ognuno con la sua guida: passando dall'una all'altra si ritrova il punto in cui si era). Ricorda l'ultima scelta (`localStorage` "guida-scelta"); `#ar` o `#soul` in fondo al link la forzano.
 - Non fa parte delle guide: non è nella cache dei Service Worker e non cambia né il Soul Art né l'AR.
 
 ## Suggerimenti degli ospiti (moduli Google)
