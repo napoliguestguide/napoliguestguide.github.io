@@ -998,6 +998,31 @@ window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); instal
 window.addEventListener("appinstalled", () => closeInstallHint(true));
 setTimeout(showInstallHint, INSTALL_HINT_DELAY);
 
+// ── SCANSIONI DEL QR ──────────────────────────────────────────────────────────
+// Il QR stampato apre la guida con ?qr=<posto> (es. ?qr=reception): ogni apertura da lì
+// si conta su GoatCounter, senza cookie. Le altre aperture non si contano.
+const QR_COUNTER_URL = "https://soulartguide.goatcounter.com/count";   // vuoto = nessun conteggio
+function countQrScan() {
+    const params = new URLSearchParams(location.search);
+    const place = params.get("qr");
+    if (place === null) return;
+    // Toglie ?qr dall'indirizzo: ricaricare la pagina o condividere il link non è una nuova scansione
+    params.delete("qr");
+    const rest = params.toString();
+    history.replaceState(history.state, "", location.pathname + (rest ? "?" + rest : "") + location.hash);
+    // Solo sul sito vero: le prove in locale non sporcano i numeri
+    if (!QR_COUNTER_URL || location.hostname !== "napoliguestguide.github.io" || !/^[a-z0-9-]{1,30}$/.test(place)) return;
+    const data = new URLSearchParams({
+        p: "/qr/" + place, t: "QR " + place, s: window.screen.width,
+        ns: "true",   // conta ogni scansione: altrimenti due telefoni uguali sul Wi-Fi dell'hotel sarebbero uno solo
+        b: navigator.webdriver ? 153 : 0,   // browser automatico: GoatCounter lo scarta
+        rnd: Math.random().toString(36).slice(2, 7)
+    });
+    // sendBeacon è una richiesta POST: il Service Worker non la tocca e non la salva
+    if (navigator.sendBeacon) navigator.sendBeacon(QR_COUNTER_URL + "?" + data);
+}
+try { countQrScan(); } catch (err) { console.warn("[QR] Conteggio non riuscito:", err); }
+
 // ── INIT ──────────────────────────────────────────────────────────────────────
 hotelMarker.bindPopup('<b style="font-family:var(--font)">Soul Art Hotel</b><br><small style="color:#888">' + T.it.youAreHere + '</small>');
 switchTab('places');

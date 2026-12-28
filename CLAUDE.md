@@ -26,7 +26,7 @@ img/
 └── thumbs/                — miniature 96×96 dei segnaposto (<id>.jpg)
 index.html                 — carica i 5 JS in ordine
 build.py                   — crea soul-art-hotel-guide.html (python build.py)
-sw.js                      — Service Worker PWA (CACHE_VERSION attuale: 85)
+sw.js                      — Service Worker PWA (CACHE_VERSION attuale: 86)
 soul-art-hotel-guide.html  — file standalone con tutto inlined (per distribuzione diretta)
 ar/                        — guida dell'Art Resort Galleria Umberto, copia separata (vedi sotto)
 scegli.html                — pagina di lavoro con lo switch Soul Art / AR (vedi sotto)
@@ -74,7 +74,7 @@ git add -A && git commit -m "descrizione" && git push origin master
 
 ```js
 // sw.js – riga 3
-const CACHE_VERSION = 85;  // incrementare ad ogni deploy con modifiche
+const CACHE_VERSION = 86;  // incrementare ad ogni deploy con modifiche
 ```
 
 Dopo il bump l'utente deve: aprire l'app → aspettare 10 sec → chiudere e riaprire la scheda.
@@ -218,6 +218,15 @@ Su telefono zoom e "i" si nascondono mentre è aperto un pannello (Hotel, Luoghi
 - Un modulo per hotel (scelta dell'utente), creati da Raffaele con l'account Google r.vatiero e condivisi con rasma87 (l'account collegato a Claude); le risposte finiscono nel foglio Google di ciascun modulo, nell'account r.vatiero.
 - Soul Art: `SUGGEST_URL` in `js/data-translations.js` (vuoto = nessun tasto). AR: `suggestUrl` in `ar/js/data-hotels.js` (`null` = nessun tasto). Usare il link che dà Google (Pubblica → Copia link per chi risponde, tipo forms.gle/…): quello costruito dall'id del modulo (`/d/<id>/viewform`) dava «documento non pubblicato».
 - Se un modulo non è pubblicato gli ospiti vedono «modulo non disponibile»: va pubblicato da Google Moduli (tasto Pubblica).
+
+---
+
+## Scansioni del QR (GoatCounter)
+
+- Il QR stampato del Soul Art apre `https://napoliguestguide.github.io/?qr=reception`. **Non cambiare né togliere `?qr=`**: il cartello è stampato. Per un altro posto si fa un altro QR con un altro nome (`?qr=camera`: minuscole, numeri e trattini), senza toccare il codice.
+- `countQrScan()` in `app.js` manda ogni apertura con `?qr=` a GoatCounter (`QR_COUNTER_URL`, vuoto = nessun conteggio) come pagina `/qr/<posto>`, poi toglie `?qr` dall'indirizzo. Le aperture normali non si contano. Funziona solo sul sito vero, non in locale.
+- `ns=true` conta ogni scansione: senza, GoatCounter unirebbe i telefoni uguali collegati allo stesso Wi-Fi.
+- Statistiche: https://soulartguide.goatcounter.com (account di Raffaele). Nessun cookie; la riga sulla privacy è in fondo alla scheda Hotel (`privacy_note` in `HOTEL_STRINGS`). Solo Soul Art: l'AR non ha il conteggio.
 
 ---
 

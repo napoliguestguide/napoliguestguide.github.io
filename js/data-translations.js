@@ -32,7 +32,8 @@ const HOTEL_STRINGS = {
         credits_intro: "Map photos from Wikimedia Commons. Tap a place to see the original.",
         suggest_title: "Suggestions",
         suggest_desc: "How can we improve this guide? Leave us a suggestion: it only takes a few seconds.",
-        suggest_btn: "Leave a suggestion"
+        suggest_btn: "Leave a suggestion",
+        privacy_note: "Openings from the hotel\u2019s QR code are counted anonymously and without cookies, using GoatCounter."
     },
     it: {
         reception_title: "Reception",
@@ -53,7 +54,8 @@ const HOTEL_STRINGS = {
         credits_intro: "Foto dei segnaposto da Wikimedia Commons. Tocca un luogo per vedere l\u2019originale.",
         suggest_title: "Suggerimenti",
         suggest_desc: "Come possiamo migliorare questa guida? Lasciaci un consiglio: bastano pochi secondi.",
-        suggest_btn: "Lascia un suggerimento"
+        suggest_btn: "Lascia un suggerimento",
+        privacy_note: "Le aperture dal codice QR dell\u2019hotel sono contate in forma anonima e senza cookie, con GoatCounter."
     },
     fr: {
         reception_title: "R\u00E9ception",
@@ -74,7 +76,8 @@ const HOTEL_STRINGS = {
         credits_intro: "Photos des rep\u00E8res\u00A0: Wikimedia Commons. Touchez un lieu pour voir l\u2019original.",
         suggest_title: "Suggestions",
         suggest_desc: "Comment am\u00E9liorer ce guide\u00A0? Laissez-nous une suggestion\u00A0: quelques secondes suffisent.",
-        suggest_btn: "Laisser une suggestion"
+        suggest_btn: "Laisser une suggestion",
+        privacy_note: "Les ouvertures depuis le code QR de l\u2019h\u00F4tel sont compt\u00E9es de fa\u00E7on anonyme et sans cookies, avec GoatCounter."
     },
     es: {
         reception_title: "Recepci\u00F3n",
@@ -95,7 +98,8 @@ const HOTEL_STRINGS = {
         credits_intro: "Fotos de los marcadores: Wikimedia Commons. Toca un lugar para ver el original.",
         suggest_title: "Sugerencias",
         suggest_desc: "\u00BFC\u00F3mo podemos mejorar esta gu\u00EDa? D\u00E9janos una sugerencia: solo te llevar\u00E1 unos segundos.",
-        suggest_btn: "Dejar una sugerencia"
+        suggest_btn: "Dejar una sugerencia",
+        privacy_note: "Las aperturas desde el c\u00F3digo QR del hotel se cuentan de forma an\u00F3nima y sin cookies, con GoatCounter."
     },
     de: {
         reception_title: "Rezeption",
@@ -116,7 +120,8 @@ const HOTEL_STRINGS = {
         credits_intro: "Fotos der Karte von Wikimedia Commons. Tippen Sie auf einen Ort, um das Original zu sehen.",
         suggest_title: "Vorschl\u00E4ge",
         suggest_desc: "Wie k\u00F6nnen wir diesen Guide verbessern? Hinterlassen Sie uns einen Vorschlag: Es dauert nur wenige Sekunden.",
-        suggest_btn: "Vorschlag senden"
+        suggest_btn: "Vorschlag senden",
+        privacy_note: "Aufrufe \u00FCber den QR-Code des Hotels werden anonym und ohne Cookies mit GoatCounter gez\u00E4hlt."
     }
 };
 
@@ -240,7 +245,8 @@ function renderHotelInfo(lang) {
             <summary>${s.credits_title}</summary>
             <p>${s.credits_intro}</p>
             <ul>${photoCreditsHtml(lang)}</ul>
-        </details>`;
+        </details>
+        <p class="hotel-privacy">${s.privacy_note}</p>`;
 }
 
 function photoCreditsHtml(lang) {
