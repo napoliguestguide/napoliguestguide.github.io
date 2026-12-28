@@ -328,16 +328,16 @@
             display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
             pointer-events: none;
         }
-        #splash::before { content: ""; position: absolute; inset: 0; background: #ffffff; animation: splashBg 1.8s linear forwards; }
+        #splash::before { content: ""; position: absolute; inset: 0; background: #ffffff; animation: splashBg 3.2s linear forwards; }
         #splash img {
             position: relative; width: 160px; height: auto;
-            animation: splashLogo 2.4s ease both;
+            animation: splashLogo 4s ease both;
         }
         #splash-tagline {
             position: relative;
             font-size: 0.6rem; letter-spacing: 4px; text-transform: uppercase;
             color: var(--gold);
-            animation: splashTag 1.5s ease both;
+            animation: splashTag 2.7s ease both;
         }
 
         /* ── Entrata dell'app dopo lo splash ─────────────────────────── */
@@ -348,16 +348,16 @@
         @keyframes introLeft { from { opacity:0; transform:translateX(-28px); } to { opacity:1; transform:none; } }
         @keyframes introPop  { 0% { opacity:0; transform:scale(0.2); } 70% { opacity:1; transform:scale(1.15); } 100% { opacity:1; transform:scale(1); } }
         @media (prefers-reduced-motion: no-preference) {
-            .intro #panel             { animation: introLeft 0.6s ease 1.3s both; }
-            .intro #mobile-tabs       { animation: introUp 0.5s ease 1.3s both; }
+            .intro #panel             { animation: introLeft 0.6s ease 2.4s both; }
+            .intro #mobile-tabs       { animation: introUp 0.5s ease 2.4s both; }
             .intro #mobile-header,
-            .intro #mobile-lang       { animation: introFade 0.6s ease 1.4s both; }
-            .intro #weather-chip      { animation: introFade 0.6s ease var(--intro-base, 1.85s) both; }
-            .intro .hotel-marker-wrap { animation: introPop 0.5s ease var(--intro-base, 1.85s) both; }
+            .intro #mobile-lang       { animation: introFade 0.6s ease 2.5s both; }
+            .intro #weather-chip      { animation: introFade 0.6s ease var(--intro-base, 3.05s) both; }
+            .intro .hotel-marker-wrap { animation: introPop 0.5s ease var(--intro-base, 3.05s) both; }
             .intro .custom-marker,
             .intro .poi-item {
                 animation-duration: 0.45s; animation-timing-function: ease; animation-fill-mode: both;
-                animation-delay: calc(var(--intro-base, 1.85s) + 0.2s + var(--i, 0) * var(--step));
+                animation-delay: calc(var(--intro-base, 3.05s) + 0.2s + var(--i, 0) * var(--step));
             }
             .intro .custom-marker     { animation-name: introPop; --step: 35ms; }
             .intro .poi-item          { animation-name: introUp;  --step: 45ms; }
@@ -2361,10 +2361,10 @@ const hotelMarker = L.marker(HOTEL.coor, { icon:hotelIcon }).addTo(map);
 // ── ANIMAZIONE DI APERTURA ────────────────────────────────────────────────────
 // Il logo dello splash si rimpicciolisce e vola sul segnaposto dell'hotel, che compare
 // all'arrivo; poi gli altri luoghi si accendono intorno. Tempi in ms dall'apertura della pagina.
-const INTRO_FLIGHT_START = 1050;
-const INTRO_FLIGHT_MS = 950;
-const INTRO_LANDING = 1850;
-const INTRO_HOTEL_PANEL = 3000;
+const INTRO_FLIGHT_START = 1900;
+const INTRO_FLIGHT_MS = 1400;
+const INTRO_LANDING = 3050;
+const INTRO_HOTEL_PANEL = 4300;
 const introPlaying = document.documentElement.classList.contains("intro");
 let introInteracted = false;
 
@@ -2383,7 +2383,7 @@ let introInteracted = false;
     }, { once:true, passive:true }));
     setTimeout(flyLogoToHotel, Math.max(0, INTRO_FLIGHT_START - performance.now()));
     const splash = document.getElementById("splash");
-    setTimeout(() => { splash.style.display = "none"; }, Math.max(0, 2600 - performance.now()));
+    setTimeout(() => { splash.style.display = "none"; }, Math.max(0, 4100 - performance.now()));
 })();
 
 function flyLogoToHotel() {
