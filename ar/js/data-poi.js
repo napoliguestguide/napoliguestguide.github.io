@@ -199,12 +199,12 @@ const POI_DATA = [
         id: "santelmo", cat: "nature", coor: [40.84457321478196, 14.238862910672024],
         nome: { en:"Castel Sant'Elmo", it:"Castel Sant'Elmo", fr:"Castel Sant'Elmo", es:"Castel Sant'Elmo", de:"Castel Sant'Elmo" },
         desc: {
-            en: "A star-shaped 16th-century fortress perched on the Vomero hill. Offers the most complete panorama over Naples, Vesuvius and the gulf. Reachable by the Chiaia funicular.",
-            it: "Fortezza stellare del \u201800 arroccata sulla collina del Vomero. Offre il panorama pi\u00F9 completo su Napoli, il Vesuvio e il golfo. Raggiungibile con la funicolare di Chiaia.",
-            fr: "Une forteresse \u00E9toil\u00E9e du XVIe si\u00E8cle perch\u00E9e sur la colline du Vomero. Offre le panorama le plus complet sur Naples, le V\u00E9suve et le golfe. Accessible par le funiculaire de Chiaia.",
-            es: "Una fortaleza estrellada del siglo XVI encaramada en la colina del Vomero. Ofrece el panorama m\u00E1s completo sobre N\u00E1poles, el Vesubio y el golfo. Accesible por el funicular de Chiaia.", de:"Eine sternförmige Festung aus dem 16. Jahrhundert auf dem Vomero-Hügel. Sie bietet das umfassendste Panorama über Neapel, den Vesuv und den Golf. Erreichbar mit der Standseilbahn von Chiaia."
+            en: "A star-shaped 16th-century fortress perched on the Vomero hill. Offers the most complete panorama over Naples, Vesuvius and the gulf. Reachable by the Funicolare Centrale (Piazza Fuga stop) or Metro L1 (Vanvitelli).",
+            it: "Fortezza stellare del \u2019500 arroccata sulla collina del Vomero. Offre il panorama pi\u00F9 completo su Napoli, il Vesuvio e il golfo. Raggiungibile con la Funicolare Centrale (fermata Piazza Fuga) o con la Metro L1 (Vanvitelli).",
+            fr: "Une forteresse \u00E9toil\u00E9e du XVIe si\u00E8cle perch\u00E9e sur la colline du Vomero. Offre le panorama le plus complet sur Naples, le V\u00E9suve et le golfe. Accessible par le Funiculaire Central (arrêt Piazza Fuga) ou le Métro L1 (Vanvitelli).",
+            es: "Una fortaleza estrellada del siglo XVI encaramada en la colina del Vomero. Ofrece el panorama m\u00E1s completo sobre N\u00E1poles, el Vesubio y el golfo. Accesible con el Funicular Central (parada Piazza Fuga) o el Metro L1 (Vanvitelli).", de:"Eine sternförmige Festung aus dem 16. Jahrhundert auf dem Vomero-Hügel. Sie bietet das umfassendste Panorama über Neapel, den Vesuv und den Golf. Erreichbar mit der Funicolare Centrale (Haltestelle Piazza Fuga) oder der Metro L1 (Vanvitelli)."
         },
-        distanza: { en:"~25 min by Funicolare Centrale", it:"~25 min con la Funicolare Centrale", fr:"~25 min avec le Funiculaire Central", es:"~25 min con el Funicular Central", de:"~25 Min. mit der Funicolare Centrale" },
+        distanza: { en:"~25 min by Funicolare Centrale or ~35 min by Metro L1", it:"~25 min con Funicolare Centrale o ~35 min con Metro L1", fr:"~25 min avec Funiculaire Central ou ~35 min avec Métro L1", es:"~25 min con Funicular Central o ~35 min con Metro L1", de:"~25 Min. mit Funicolare Centrale oder ~35 Min. mit Metro L1" },
         sempreAperto: false,
         ticketInfo: {
             orari: [
@@ -216,7 +216,7 @@ const POI_DATA = [
                 { tipo:{ en:"Reduced", it:"Ridotto", fr:"R\u00E9duit", es:"Reducido", de:"Ermäßigt" }, prezzo:"\u20AC2.50" },
                 { tipo:{ en:"Under 18 EU", it:"Under 18 UE", fr:"Moins de 18 ans UE", es:"Menores 18 UE", de:"Unter 18 (EU)" }, prezzo:"Free" }
             ],
-            note: { en:"Chiaia funicular: \u20AC1.30 (integrated with ANM ticket)", it:"Funicolare di Chiaia: \u20AC1,30 (integrata con biglietto ANM)", fr:"Funiculaire de Chiaia\u00A0: \u20AC1,30 (int\u00E9gr\u00E9 au billet ANM)", es:"Funicular de Chiaia: \u20AC1,30 (integrado en billete ANM)", de:"Standseilbahn Chiaia: 1,30 € (mit ANM-Ticket)" }
+            note: { en:"Funicolare Centrale: \u20AC1.30 (integrated with ANM ticket)", it:"Funicolare Centrale: \u20AC1,30 (integrata con biglietto ANM)", fr:"Funiculaire Central\u00A0: \u20AC1,30 (int\u00E9gr\u00E9 au billet ANM)", es:"Funicular Central: \u20AC1,30 (integrado en billete ANM)", de:"Funicolare Centrale: 1,30 € (mit ANM-Ticket)" }
         }
     },
     {
@@ -491,7 +491,7 @@ const POI_DATA = [
             fr: "La place au sommet de la colline entre la forteresse étoilée et la Certosa di San Martino offre le panorama le plus icônique de Naples. Le musée de la Certosa abrite un art baroque remarquable, des crèches historiques et une collection de navires.",
             es: "La plaza en la cima de la colina entre la fortaleza estrellada y la Certosa di San Martino ofrece el panorama más icónico de Nápoles. El museo de la Certosa alberga notable arte barroco, belenes históricos y una colección de embarcaciones.", de:"Der Platz auf dem Hügel zwischen der Sternfestung und dem Kloster Certosa di San Martino bietet das berühmteste Panorama Neapels. Das Museum der Certosa zeigt bedeutende Barockkunst, Weihnachtskrippen und eine historische Schiffssammlung."
         },
-        distanza: { en:"~25 min by Funicolare Centrale", it:"~25 min con la Funicolare Centrale", fr:"~25 min avec le Funiculaire Central", es:"~25 min con el Funicular Central", de:"~25 Min. mit der Funicolare Centrale" },
+        distanza: { en:"~25 min by Funicolare Centrale or ~35 min by Metro L1", it:"~25 min con Funicolare Centrale o ~35 min con Metro L1", fr:"~25 min avec Funiculaire Central ou ~35 min avec Métro L1", es:"~25 min con Funicular Central o ~35 min con Metro L1", de:"~25 Min. mit Funicolare Centrale oder ~35 Min. mit Metro L1" },
         sempreAperto: false,
         ticketInfo: {
             orari: [
@@ -503,7 +503,7 @@ const POI_DATA = [
                 { tipo:{ en:"Castel Sant’Elmo", it:"Castel Sant’Elmo", fr:"Castel Sant’Elmo", es:"Castel Sant’Elmo", de:"Castel Sant’Elmo" }, prezzo:"€5" },
                 { tipo:{ en:"Piazza (panorama)", it:"Piazza (panorama)", fr:"Place (panorama)", es:"Plaza (panorama)", de:"Platz (Aussicht)" }, prezzo:"Free" }
             ],
-            note: { en:"Combined ticket Castel + Certosa: €8. Reach via Chiaia or Montesanto funicular", it:"Biglietto combinato Castel + Certosa: €8. Raggiungibile con funicolare di Chiaia o Montesanto", fr:"Billet combiné Castel + Certosa : €8. Accessible par le funiculaire de Chiaia ou Montesanto", es:"Entrada combinada Castel + Certosa: €8. Accesible en funicular de Chiaia o Montesanto", de:"Kombiticket Castel + Certosa: 8 €. Erreichbar mit der Standseilbahn Chiaia oder Montesanto" }
+            note: { en:"Combined ticket Castel + Certosa: €8. Reach via Funicolare Centrale or Metro L1 (Vanvitelli)", it:"Biglietto combinato Castel + Certosa: €8. Raggiungibile con Funicolare Centrale o Metro L1 (Vanvitelli)", fr:"Billet combiné Castel + Certosa : €8. Accessible par le Funiculaire Central ou le Métro L1 (Vanvitelli)", es:"Entrada combinada Castel + Certosa: €8. Accesible en Funicular Central o Metro L1 (Vanvitelli)", de:"Kombiticket Castel + Certosa: 8 €. Erreichbar mit der Funicolare Centrale oder der Metro L1 (Vanvitelli)" }
         }
     },
     {

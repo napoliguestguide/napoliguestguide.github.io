@@ -27,7 +27,7 @@ img/
 └── thumbs/                — miniature 96×96 dei segnaposto (<id>.jpg)
 index.html                 — carica i 5 JS in ordine
 build.py                   — crea soul-art-hotel-guide.html (python build.py)
-sw.js                      — Service Worker PWA (CACHE_VERSION attuale: 89)
+sw.js                      — Service Worker PWA (CACHE_VERSION attuale: 90)
 soul-art-hotel-guide.html  — file standalone con tutto inlined (per distribuzione diretta)
 ar/                        — guida dell'Art Resort Galleria Umberto, copia separata (vedi sotto)
 scegli.html                — pagina di lavoro con lo switch Soul Art / AR (vedi sotto)
@@ -75,7 +75,7 @@ git add -A && git commit -m "descrizione" && git push origin master
 
 ```js
 // sw.js – riga 3
-const CACHE_VERSION = 89;  // incrementare ad ogni deploy con modifiche
+const CACHE_VERSION = 90;  // incrementare ad ogni deploy con modifiche
 ```
 
 Dopo il bump l'utente deve: aprire l'app → aspettare 10 sec → chiudere e riaprire la scheda.
@@ -263,7 +263,7 @@ Coordinate: `[40.844445798762386, 14.2496106966444]` (in `js/app.js` → `const 
 
 **Orari per giorno e capolinea**: campo `schedule` nell'oggetto linea (gruppi di giorni → righe `from`/`first`/`last`) → tabella al posto di Prima/Ultima. Usato per la Linea 1: Dom–Gio da Piscinola 6:00–22:30, da Centro Direzionale 6:15–23:00; Ven–Sab da Piscinola 6:00–1:20, da Centro Direzionale 6:15–1:32. Senza `rows` (gruppo → `first`/`last`) è una riga per gruppo di giorni: usato per le funicolari Centrale (Lun–Mar 7:00–22:30; Mer, Gio, Dom 7:00–0:30; Ven–Sab 7:00–2:00; corse dirette ogni 30 min nella nota) e di Chiaia (Mer–Gio 7:00–22:30; Dom, Lun, Mar 7:00–0:30; Ven–Sab 7:00–2:00).
 
-**Chiusura funicolare**: campo `closureNote` nell'oggetto linea → banner rosso nel pannello.
+**Chiusura funicolare**: campo `closureNote` nell'oggetto linea → banner rosso nel pannello. La Funicolare di Montesanto è chiusa (dicembre 2026): finché non riapre, le schede di Castel Sant'Elmo e San Martino consigliano solo Funicolare Centrale o Metro L1 (Vanvitelli), in entrambe le guide (scelta dell'utente).
 
 ---
 
