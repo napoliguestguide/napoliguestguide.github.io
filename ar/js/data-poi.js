@@ -19,7 +19,7 @@ const POI_DATA = [
             fr: "Le c\u0153ur symbolique de Naples\u00A0: sa plus grande place, encadr\u00E9e par la Basilique de San Francesco di Paola, s\u2019ouvre directement sur le Palais Royal (1600) \u2014 r\u00E9sidence des vice-rois espagnols puis des Bourbons. Les dix-huit appartements royaux conservent tapisseries, peintures et meubles d\u2019\u00E9poque. La place est gratuite et incontournable au coucher du soleil\u00A0; le Palais est payant.",
             es: "El coraz\u00F3n simb\u00F3lico de N\u00E1poles: su plaza m\u00E1s grande, enmarcada por la Bas\u00EDlica de San Francisco de Paula, se abre directamente al Palacio Real (1600) \u2014 residencia de los virreyes espa\u00F1oles y luego de los Borbones. Los dieciocho apartamentos reales conservan tapices, pinturas y muebles de \u00E9poca. La plaza es gratuita e imprescindible al atardecer; el Palacio es de pago.", de:"Das symbolische Herz Neapels: Der größte Platz der Stadt, eingerahmt von der Basilika San Francesco di Paola, öffnet sich direkt zum Königspalast (1600) — Residenz der spanischen Vizekönige und später der Bourbonen. Die achtzehn königlichen Gemächer zeigen außergewöhnliche Wandteppiche, Gemälde und historische Möbel. Der Platz ist frei zugänglich und bei Sonnenuntergang ein Muss; für den Palast braucht man ein Ticket."
         },
-        distanza: { en:"~15 min walk", it:"~15 min a piedi", fr:"~15 min \u00E0 pied", es:"~15 min a pie", de:"~15 Min. zu Fuß" },
+        distanza: { en:"~4 min walk", it:"~4 min a piedi", fr:"~4 min à pied", es:"~4 min a pie", de:"~4 Min. zu Fuß" },
         sempreAperto: false,
         ticketInfo: {
             orari: [
@@ -44,7 +44,7 @@ const POI_DATA = [
             fr: "Le plus ancien ch\u00E2teau de Naples, perch\u00E9 sur un \u00EElot face \u00E0 la mer. La l\u00E9gende dit que Virgile y cacha un \u0153uf magique dans ses fondations. Vue panoramique \u00E9poustouflante sur le golfe.",
             es: "El castillo m\u00E1s antiguo de N\u00E1poles, encaramado en un islote frente al mar. Seg\u00FAn la leyenda, el poeta Virgilio ocult\u00F3 un huevo m\u00E1gico en sus cimientos. Vistas panor\u00E1micas al golfo.", de:"Die älteste Burg Neapels, auf einer kleinen Insel im Meer gelegen. Der Legende nach versteckte der Dichter Vergil ein magisches Ei in ihren Fundamenten. Atemberaubender Blick über den Golf."
         },
-        distanza: { en:"~25 min walk", it:"~25 min a piedi", fr:"~25 min \u00E0 pied", es:"~25 min a pie", de:"~25 Min. zu Fuß" },
+        distanza: { en:"~18 min walk", it:"~18 min a piedi", fr:"~18 min à pied", es:"~18 min a pie", de:"~18 Min. zu Fuß" },
         sempreAperto: false,
         ticketInfo: {
             orari: [
@@ -64,7 +64,7 @@ const POI_DATA = [
             fr: "Une imposante forteresse m\u00E9di\u00E9vale construite en 1279, avec cinq puissantes tours cylindriques. Abrite le Mus\u00E9e Civique avec fresques et sculptures de l\u2019\u00E9poque aragonaise.",
             es: "Una imponente fortaleza medieval construida en 1279, con cinco poderosas torres cilind\u00E9ricas. Alberga el Museo C\u00EDvico con frescos y esculturas de \u00E9poca aragonesa.", de:"Eine imposante mittelalterliche Festung von 1279 mit fünf mächtigen Rundtürmen. Sie beherbergt das Stadtmuseum mit Fresken und Skulpturen aus der aragonesischen Zeit."
         },
-        distanza: { en:"~20 min walk", it:"~20 min a piedi", fr:"~20 min \u00E0 pied", es:"~20 min a pie", de:"~20 Min. zu Fuß" },
+        distanza: { en:"~5 min walk", it:"~5 min a piedi", fr:"~5 min à pied", es:"~5 min a pie", de:"~5 Min. zu Fuß" },
         sempreAperto: false,
         ticketInfo: {
             orari: [
@@ -87,7 +87,7 @@ const POI_DATA = [
             fr: "Une cath\u00E9drale de fer et de verre construite en 1890. La galerie couverte la plus \u00E9l\u00E9gante du Sud de l\u2019Italie, avec sa coupole en croix inspir\u00E9e de la Galleria Vittorio Emanuele II \u00E0 Milan.",
             es: "Una catedral de hierro y vidrio construida en 1890. La galer\u00EDa cubierta m\u00E1s elegante del sur de Italia, con su c\u00FApula cruciforme inspirada en la Galleria Vittorio Emanuele II de Mil\u00E1n.", de:"Eine Kathedrale aus Eisen und Glas, erbaut 1890. Die eleganteste überdachte Passage Süditaliens, mit kreuzförmiger Kuppel nach dem Vorbild der Galleria Vittorio Emanuele II in Mailand."
         },
-        distanza: { en:"~18 min walk", it:"~18 min a piedi", fr:"~18 min \u00E0 pied", es:"~18 min a pie", de:"~18 Min. zu Fuß" },
+        distanza: { en:"The hotel is here", it:"L'hotel è qui", fr:"L'hôtel est ici", es:"El hotel está aquí", de:"Das Hotel ist hier" },
         sempreAperto: true
     },
     {
@@ -100,7 +100,7 @@ const POI_DATA = [
             fr: "L\u2019un des mus\u00E9es les plus importants au monde pour l\u2019Antiquit\u00E9 gr\u00E9co-romaine. Il abrite les tr\u00E9sors de Pomp\u00E9i et d\u2019Herculanum : mosa\u00EFques, fresques, la Collection Farn\u00E8se et le Cabinet Secret.",
             es: "Uno de los museos m\u00E1s importantes del mundo para la antig\u00FCedad grecorromana. Alberga los tesoros de Pompeya y Herculano: mosaicos extraordinarios, frescos, la Colecci\u00F3n Farnesio y el famoso Gabinete Secreto.", de:"Eines der bedeutendsten Museen der Welt für die griechisch-römische Antike. Es zeigt Schätze aus Pompeji und Herculaneum: außergewöhnliche Mosaike, Fresken, die Sammlung Farnese und das berühmte Geheime Kabinett."
         },
-        distanza: { en:"~10 min walk", it:"~10 min a piedi", fr:"~10 min \u00E0 pied", es:"~10 min a pie", de:"~10 Min. zu Fuß" },
+        distanza: { en:"~24 min walk", it:"~24 min a piedi", fr:"~24 min à pied", es:"~24 min a pie", de:"~24 Min. zu Fuß" },
         sempreAperto: false,
         ticketInfo: {
             orari: [
@@ -125,7 +125,7 @@ const POI_DATA = [
             fr: "Un chef-d\u2019\u0153uvre absolu de l\u2019art napolitain du XVIIIe si\u00E8cle. Le Christ Voil\u00E9 de Sanmartino est consid\u00E9r\u00E9 comme l\u2019une des sculptures en marbre les plus extraordinaires jamais cr\u00E9\u00E9es.",
             es: "Una obra maestra absoluta del arte napolitano del siglo XVIII. El Cristo Velado de Sanmartino es considerado una de las esculturas en m\u00E1rmol m\u00E1s extraordinarias jam\u00E1s creadas \u2014 el velo parece tejido real.", de:"Ein absolutes Meisterwerk der neapolitanischen Kunst des 18. Jahrhunderts. Giuseppe Sanmartinos Verhüllter Christus gilt als eine der außergewöhnlichsten Marmorskulpturen überhaupt — der Schleier wirkt wie echter Stoff."
         },
-        distanza: { en:"~12 min walk", it:"~12 min a piedi", fr:"~12 min \u00E0 pied", es:"~12 min a pie", de:"~12 Min. zu Fuß" },
+        distanza: { en:"~22 min walk", it:"~22 min a piedi", fr:"~22 min à pied", es:"~22 min a pie", de:"~22 Min. zu Fuß" },
         sempreAperto: false,
         ticketInfo: {
             orari: [
@@ -148,7 +148,7 @@ const POI_DATA = [
             fr: "La c\u00E9l\u00E8bre rue des santons et de la cr\u00E8che napolitaine, anim\u00E9e toute l\u2019ann\u00E9e. Des ateliers artisanaux o\u00F9 les figures sacr\u00E9es voisinent avec des repr\u00E9sentations satiriques de c\u00E9l\u00E9brit\u00E9s.",
             es: "La famosa calle de los pastores y el bel\u00E9n napolitano, animada todo el a\u00F1o. Talleres artesanales donde las figuras sagradas conviven con reproducciones sat\u00EDricas de famosos contempor\u00E1neos.", de:"Die berühmte Gasse der Krippenfiguren und der neapolitanischen Weihnachtskrippe, das ganze Jahr über belebt. In den Werkstätten stehen Heiligenfiguren neben satirischen Figuren heutiger Prominenter."
         },
-        distanza: { en:"~13 min walk", it:"~13 min a piedi", fr:"~13 min \u00E0 pied", es:"~13 min a pie", de:"~13 Min. zu Fuß" },
+        distanza: { en:"~25 min walk", it:"~25 min a piedi", fr:"~25 min à pied", es:"~25 min a pie", de:"~25 Min. zu Fuß" },
         sempreAperto: true
     },
     {
@@ -161,7 +161,7 @@ const POI_DATA = [
             fr: "Un labyrinthe de galeries, citernes et tunnels creus\u00E9s dans le tuf volcanique, certains datant du IVe si\u00E8cle av. J.-C. Une ville sous la ville, utilis\u00E9e comme abri anti-a\u00E9rien pendant la Seconde Guerre mondiale.",
             es: "Un laberinto de galer\u00EDas, cisternas y t\u00FAneles excavados en la toba volc\u00E1nica, algunos del siglo IV a.C. Una ciudad bajo la ciudad, usada como refugio anticreo durante la Segunda Guerra Mundial.", de:"Ein Labyrinth aus Gängen, Zisternen und Tunneln im vulkanischen Tuffstein, teils aus dem 4. Jahrhundert v. Chr. Eine Stadt unter der Stadt, im Zweiten Weltkrieg auch als Luftschutzbunker genutzt."
         },
-        distanza: { en:"~12 min walk", it:"~12 min a piedi", fr:"~12 min \u00E0 pied", es:"~12 min a pie", de:"~12 Min. zu Fuß" },
+        distanza: { en:"~26 min walk", it:"~26 min a piedi", fr:"~26 min à pied", es:"~26 min a pie", de:"~26 Min. zu Fuß" },
         sempreAperto: false,
         ticketInfo: {
             orari: [{ giorni:{ en:"Every day", it:"Tutti i giorni", fr:"Tous les jours", es:"Todos los d\u00EDas", de:"Täglich" }, ore:"10:00 \u2013 18:00" }],
@@ -181,7 +181,7 @@ const POI_DATA = [
             fr: "La cath\u00E9drale d\u00E9di\u00E9e \u00E0 San Gennaro, saint patron de Naples. Trois fois par an s\u2019y accomplit le miracle de la liqu\u00E9faction du sang du saint. La chapelle du Tr\u00E9sor est un chef-d\u2019\u0153uvre baroque.",
             es: "La catedral dedicada a San Jenaro, patr\u00F3n de N\u00E1poles. Tres veces al a\u00F1o se produce el milagro de la licuefacci\u00F3n de la sangre del santo. La capilla del Tesoro es una obra maestra barroca.", de:"Die Kathedrale des heiligen Januarius (San Gennaro), Schutzpatron Neapels. Dreimal im Jahr ereignet sich hier das Wunder der Blutverflüssigung des Heiligen. Die Schatzkapelle ist ein Meisterwerk des Barock."
         },
-        distanza: { en:"~15 min walk", it:"~15 min a piedi", fr:"~15 min \u00E0 pied", es:"~15 min a pie", de:"~15 Min. zu Fuß" },
+        distanza: { en:"~29 min walk", it:"~29 min a piedi", fr:"~29 min à pied", es:"~29 min a pie", de:"~29 Min. zu Fuß" },
         sempreAperto: false,
         ticketInfo: {
             orari: [
@@ -204,7 +204,7 @@ const POI_DATA = [
             fr: "Une forteresse \u00E9toil\u00E9e du XVIe si\u00E8cle perch\u00E9e sur la colline du Vomero. Offre le panorama le plus complet sur Naples, le V\u00E9suve et le golfe. Accessible par le funiculaire de Chiaia.",
             es: "Una fortaleza estrellada del siglo XVI encaramada en la colina del Vomero. Ofrece el panorama m\u00E1s completo sobre N\u00E1poles, el Vesubio y el golfo. Accesible por el funicular de Chiaia.", de:"Eine sternförmige Festung aus dem 16. Jahrhundert auf dem Vomero-Hügel. Sie bietet das umfassendste Panorama über Neapel, den Vesuv und den Golf. Erreichbar mit der Standseilbahn von Chiaia."
         },
-        distanza: { en:"~20 min by funicular", it:"~20 min in funicolare", fr:"~20 min en funiculaire", es:"~20 min en funicular", de:"~20 Min. mit der Standseilbahn" },
+        distanza: { en:"~25 min by Funicolare Centrale", it:"~25 min con la Funicolare Centrale", fr:"~25 min avec le Funiculaire Central", es:"~25 min con el Funicular Central", de:"~25 Min. mit der Funicolare Centrale" },
         sempreAperto: false,
         ticketInfo: {
             orari: [
@@ -228,7 +228,7 @@ const POI_DATA = [
             fr: "Le principal port de Naples pour les hydroglisseurs et ferries vers Capri, Ischia, Procida et la C\u00F4te Amalfitaine. D\u00E9parts aussi pour les \u00CEles \u00C9oliennes et la Sicile.",
             es: "El principal puerto de N\u00E1poles para aliscafos y ferris hacia Capri, Isquia, P\u00F3cida y la Costa Amalfitana. Tambi\u00E9n salidas hacia las Islas Eolias y Sicilia.", de:"Neapels wichtigster Hafen für Tragflügelboote und Fähren nach Capri, Ischia, Procida und an die Amalfiküste. Auch Abfahrten zu den Liparischen Inseln und nach Sizilien."
         },
-        distanza: { en:"~20 min walk", it:"~20 min a piedi", fr:"~20 min \u00E0 pied", es:"~20 min a pie", de:"~20 Min. zu Fuß" },
+        distanza: { en:"~11 min walk", it:"~11 min a piedi", fr:"~11 min à pied", es:"~11 min a pie", de:"~11 Min. zu Fuß" },
         sempreAperto: false,
         ticketInfo: {
             orari: [{ giorni:{ en:"Every day", it:"Tutti i giorni", fr:"Tous les jours", es:"Todos los d\u00EDas", de:"Täglich" }, ore:"From 6:00" }],
@@ -249,7 +249,7 @@ const POI_DATA = [
             fr: "Le principal hub ferroviaire\u00A0: trains \u00E0 grande vitesse pour Rome (1h10) et Milan. Hub aussi pour la Circumvesuviana vers Pomp\u00E9i, Herculanum et Sorrente.",
             es: "El principal hub ferroviario: trenes de alta velocidad a Roma (1h 10m) y Mil\u00E1n. Tambi\u00E9n hub de la Circumvesuviana hacia Pompeya, Herculano y Sorrento.", de:"Der wichtigste Bahnknoten: Hochgeschwindigkeitszüge nach Rom (1 Std. 10) und Mailand. Auch Ausgangspunkt der Circumvesuviana nach Pompeji, Herculaneum und Sorrent."
         },
-        distanza: { en:"~20 min walk", it:"~20 min a piedi", fr:"~20 min \u00E0 pied", es:"~20 min a pie", de:"~20 Min. zu Fuß" },
+        distanza: { en:"~39 min walk", it:"~39 min a piedi", fr:"~39 min à pied", es:"~39 min a pie", de:"~39 Min. zu Fuß" },
         sempreAperto: false,
         ticketInfo: {
             orari: [{ giorni:{ en:"Every day", it:"Tutti i giorni", fr:"Tous les jours", es:"Todos los d\u00EDas", de:"Täglich" }, ore:{ en:"Open 24h", it:"Aperta 24h", fr:"Ouverte 24h/24", es:"Abierta 24h", de:"24 Std. geöffnet" } }],
@@ -270,7 +270,7 @@ const POI_DATA = [
             fr: "La plus belle promenade maritime du sud de l\u2019Italie, avec vue sur le V\u00E9suve et les \u00EEles du golfe. Au coucher du soleil, c\u2019est une explosion de couleurs. Parfaite pour un jogging matinal ou un ap\u00E9ritif.",
             es: "El paseo mar\u00EDtimo m\u00E1s bello del sur de Italia, con vistas al Vesubio y las islas del golfo. Al atardecer es una explosi\u00F3n de colores. Perfecto para correr por la ma\u00F1ana o tomar un aperitivo al atardecer.", de:"Die schönste Uferpromenade Süditaliens, mit Blick auf den Vesuv und die Inseln des Golfs. Bei Sonnenuntergang leuchtet sie in allen Farben. Ideal zum Joggen am Morgen oder für einen Aperitivo am Abend."
         },
-        distanza: { en:"~35 min walk", it:"~35 min a piedi", fr:"~35 min \u00E0 pied", es:"~35 min a pie", de:"~35 Min. zu Fuß" },
+        distanza: { en:"~45 min walk", it:"~45 min a piedi", fr:"~45 min à pied", es:"~45 min a pie", de:"~45 Min. zu Fuß" },
         sempreAperto: true
     },
     {
@@ -283,7 +283,7 @@ const POI_DATA = [
             fr: "L’un des opéras les plus anciens et prestigieux du monde, construit en 1737 — plus ancien que la Scala de Milan. Son somptueux auditorium accueille plus de 1 300 spectateurs et est classé au patrimoine UNESCO.",
             es: "Uno de los teatros de ópera más antiguos y prestigiosos del mundo, construido en 1737 — incluso más antiguo que La Scala de Milán. Su suntuoso auditorio acoge a más de 1.300 espectadores y es Patrimonio UNESCO.", de:"Eines der ältesten und renommiertesten Opernhäuser der Welt, erbaut 1737 — sogar älter als die Mailänder Scala. Der prachtvolle Saal bietet über 1.300 Plätze und gehört zum UNESCO-Welterbe."
         },
-        distanza: { en:"~18 min walk", it:"~18 min a piedi", fr:"~18 min à pied", es:"~18 min a pie", de:"~18 Min. zu Fuß" },
+        distanza: { en:"~2 min walk", it:"~2 min a piedi", fr:"~2 min à pied", es:"~2 min a pie", de:"~2 Min. zu Fuß" },
         sempreAperto: false,
         ticketInfo: {
             orari: [
@@ -307,7 +307,7 @@ const POI_DATA = [
             fr: "Le célèbre mural de Diego Armando Maradona dans les Quartieri Spagnoli, lieu de pèlerinage pour les fans de football du monde entier. La légende qui remporta deux titres de Serie A avec Naples (1987, 1990) y est vénérée comme un dieu.",
             es: "El icónico mural de Diego Armando Maradona en los Quartieri Spagnoli, lugar de peregrinación para aficionados al fútbol de todo el mundo. La leyenda que ganó dos ligas con el Nápoles (1987, 1990) es venerada aquí como una deidad.", de:"Das berühmte Wandbild von Diego Armando Maradona in den Quartieri Spagnoli, Pilgerort für Fußballfans aus aller Welt. Die Legende, die mit Neapel zwei Meistertitel holte (1987, 1990), wird hier wie ein Heiliger verehrt."
         },
-        distanza: { en:"~20 min walk", it:"~20 min a piedi", fr:"~20 min à pied", es:"~20 min a pie", de:"~20 Min. zu Fuß" },
+        distanza: { en:"~9 min walk", it:"~9 min a piedi", fr:"~9 min à pied", es:"~9 min a pie", de:"~9 Min. zu Fuß" },
         sempreAperto: true
     },
     {
@@ -319,7 +319,7 @@ const POI_DATA = [
             fr: "Un hypogée creusé dans le tuf de la colline de Materdei, abritant les ossements d’environ 40 000 victimes de la peste et de la famine. Lieu de profonde dévotion populaire, où les Napolitains adoptaient traditionnellement les crânes des morts anonymes.",
             es: "Un hipógeo excavado en la toba de la colina de Materdei, que alberga los huesos de unas 40.000 víctimas de la peste y el hambre. Lugar de profunda devoción popular, donde los napolitanos adoptaban tradicionalmente los cráneos de los muertos anónimos.", de:"Ein in den Tuffstein des Materdei-Hügels gehauenes Hypogäum mit den Gebeinen von rund 40.000 Opfern von Pest und Hungersnot. Ein Ort tiefer Volksfrömmigkeit, an dem die Neapolitaner traditionell Schädel namenloser Toter „adoptierten“."
         },
-        distanza: { en:"~18 min walk", it:"~18 min a piedi", fr:"~18 min à pied", es:"~18 min a pie", de:"~18 Min. zu Fuß" },
+        distanza: { en:"~41 min walk", it:"~41 min a piedi", fr:"~41 min à pied", es:"~41 min a pie", de:"~41 Min. zu Fuß" },
         sempreAperto: false,
         ticketInfo: {
             orari: [{ giorni:{ en:"Every day", it:"Tutti i giorni", fr:"Tous les jours", es:"Todos los días", de:"Täglich" }, ore:"10:00 – 17:00" }],
@@ -336,7 +336,7 @@ const POI_DATA = [
             fr: "Un musée gratuit dédié à Jacopo Cardillo, dit Jago, sculpteur contemporain qui a redéfini la sculpture hyperraéliste en marbre. Ses œuvres — dont le célèbre ‘The First Baby’ — sont exposées dans l’église désacralisée de Sant’Aspreno.",
             es: "Un museo gratuito dedicado a Jacopo Cardillo, conocido como Jago, escultor contemporáneo que ha redefinido la escultura hipperrealista en mármol. Sus obras — incluido el famoso ‘The First Baby’ — se exponen en la iglesia desacralizada de Sant’Aspreno.", de:"Ein kostenloses Museum für Jacopo Cardillo, genannt Jago, einen zeitgenössischen Bildhauer, der die hyperrealistische Marmorskulptur neu erfunden hat. Seine Werke — darunter das berühmte „The First Baby“ — sind in der entweihten Kirche Sant’Aspreno ausgestellt."
         },
-        distanza: { en:"~12 min walk", it:"~12 min a piedi", fr:"~12 min à pied", es:"~12 min a pie", de:"~12 Min. zu Fuß" },
+        distanza: { en:"~32 min walk", it:"~32 min a piedi", fr:"~32 min à pied", es:"~32 min a pie", de:"~32 Min. zu Fuß" },
         sempreAperto: false,
         ticketInfo: {
             orari: [
@@ -357,7 +357,7 @@ const POI_DATA = [
             fr: "Un joyau caché au sein d’une station de traitement des eaux du XIXe siècle. Le musée retrace le système hydraulique antique de Naples, des citernes grecques à l’aqueduc moderne, à travers machines originales, tunnels et espaces souterrains.",
             es: "Una joya oculta dentro de una planta de tratamiento de agua del siglo XIX. El museo recorre el antiguo sistema hídrico de Nápoles, desde las cisternas griegas hasta el acueducto moderno, a través de maquinaria original, túneles y espacios subterráneos.", de:"Ein verstecktes Juwel in einer Wasseraufbereitungsanlage aus dem 19. Jahrhundert. Das Museum erzählt die Geschichte der Wasserversorgung Neapels, von griechischen Zisternen bis zum modernen Aquädukt, mit originalen Maschinen, Tunneln und eindrucksvollen unterirdischen Räumen."
         },
-        distanza: { en:"~15 min walk", it:"~15 min a piedi", fr:"~15 min à pied", es:"~15 min a pie", de:"~15 Min. zu Fuß" },
+        distanza: { en:"~23 min walk", it:"~23 min a piedi", fr:"~23 min à pied", es:"~23 min a pie", de:"~23 Min. zu Fuß" },
         sempreAperto: false,
         ticketInfo: {
             orari: [{ giorni:{ en:"Sat – Sun", it:"Sab – Dom", fr:"Sam – Dim", es:"Sáb – Dom", de:"Sa – So" }, ore:"10:00 – 13:00" }],
@@ -377,7 +377,7 @@ const POI_DATA = [
             fr: "Un joyau de l’architecture gothique napolitaine, construite au XIVe siècle. Le magnifique cloître des clarisses, décoré de carreaux de majolique colorés représentant des scènes de la vie quotidienne, est l’un des coins les plus charmants de Naples.",
             es: "Una joya de la arquitectura gótica napolitana, construida en el siglo XIV. El magnífico claustro de las clarisas, decorado con vistosos azulejos de mayólica que representan escenas de la vida cotidiana, es uno de los rincones más encantadores de Nápoles.", de:"Ein Juwel der neapolitanischen Gotik aus dem 14. Jahrhundert. Der herrliche Kreuzgang der Klarissen, geschmückt mit bunten Majolikafliesen voller Alltagsszenen, ist einer der zauberhaftesten Orte Neapels."
         },
-        distanza: { en:"~10 min walk", it:"~10 min a piedi", fr:"~10 min à pied", es:"~10 min a pie", de:"~10 Min. zu Fuß" },
+        distanza: { en:"~17 min walk", it:"~17 min a piedi", fr:"~17 min à pied", es:"~17 min a pie", de:"~17 Min. zu Fuß" },
         sempreAperto: false,
         ticketInfo: {
             orari: [
@@ -400,7 +400,7 @@ const POI_DATA = [
             fr: "Une extraordinaire église baroque dont la façade est revêtue de piperno en pointe de diamant — un unicum dans l’architecture mondiale. À l’intérieur, de magnifiques fresques et la chapelle de San Giuseppe Moscati, médecin canonnisé en 1987.",
             es: "Una extraordinaria iglesia barroca cuya fachada está revestida de piperno en punta de diamante — un único en la arquitectura mundial. En su interior, magnos frescos y la capilla de San Giuseppe Moscati, médico canonizado en 1987.", de:"Eine außergewöhnliche Barockkirche, deren Fassade mit diamantförmig behauenem Piperno-Stein verkleidet ist — einzigartig in der Weltarchitektur. Innen prächtige Fresken und die Kapelle des heiligen Giuseppe Moscati, eines 1987 heiliggesprochenen Arztes."
         },
-        distanza: { en:"~10 min walk", it:"~10 min a piedi", fr:"~10 min à pied", es:"~10 min a pie", de:"~10 Min. zu Fuß" },
+        distanza: { en:"~16 min walk", it:"~16 min a piedi", fr:"~16 min à pied", es:"~16 min a pie", de:"~16 Min. zu Fuß" },
         sempreAperto: false,
         ticketInfo: {
             orari: [
@@ -421,7 +421,7 @@ const POI_DATA = [
             fr: "Une voie de fuite secrète construite en 1853 par le roi Ferdinand II pour relier le Palais Royal aux casernes. Redécouvert en 1999, il recycle une capsule temporelle : abris anti-aériens de la Seconde Guerre mondiale, voitures d’époque, Vespa et citernes antiques.",
             es: "Una ruta de escape secreta construida en 1853 por el rey Fernando II para conectar el Palacio Real con los cuarteles. Redescubierto en 1999, alberga una cápsula del tiempo: refugios antiaéreos de la Segunda Guerra Mundial, coches de época, Vespa y cisternas antiguas.", de:"Ein geheimer Fluchtweg, 1853 von König Ferdinand II. angelegt, um den Königspalast mit der Kaserne zu verbinden. 1999 wiederentdeckt, ist er eine Zeitkapsel: Luftschutzräume aus dem Zweiten Weltkrieg, Oldtimer, Vespa-Roller und antike Zisternen."
         },
-        distanza: { en:"~17 min walk", it:"~17 min a piedi", fr:"~17 min à pied", es:"~17 min a pie", de:"~17 Min. zu Fuß" },
+        distanza: { en:"~14 min walk", it:"~14 min a piedi", fr:"~14 min à pied", es:"~14 min a pie", de:"~14 Min. zu Fuß" },
         sempreAperto: false,
         ticketInfo: {
             orari: [{ giorni:{ en:"Every day", it:"Tutti i giorni", fr:"Tous les jours", es:"Todos los días", de:"Täglich" }, ore:"10:00 – 17:00" }],
@@ -442,7 +442,7 @@ const POI_DATA = [
             fr: "Un palais royal bourbon transformé en musée d’art de renommée mondiale, abritant des chefs-d’œuvre de Caravage, Titien, Raphaël et El Greco. Entouré d’un vaste parc de 130 hectares — le plus grand poumon vert de Naples — avec vue panoramique.",
             es: "Un palacio real borbónico convertido en museo de arte de clase mundial, con obras maestras de Caravaggio, Tiziano, Rafael y El Greco. Rodeado por un extenso parque de 130 hectáreas — el mayor pulmón verde de Nápoles — con vistas panorámicas.", de:"Ein bourbonischer Königspalast, heute ein Kunstmuseum von Weltrang mit Meisterwerken von Caravaggio, Tizian, Raffael und El Greco. Umgeben von einem 130 Hektar großen Park — der größten grünen Lunge Neapels — mit Blick über die Stadt."
         },
-        distanza: { en:"~30 min by bus (C63)", it:"~30 min in autobus (C63)", fr:"~30 min en bus (C63)", es:"~30 min en autobus (C63)", de:"~30 Min. mit dem Bus (C63)" },
+        distanza: { en:"~40 min by Metro L1 → Museo + bus C63", it:"~40 min con Metro L1 → Museo + bus C63", fr:"~40 min avec Métro L1 → Museo + bus C63", es:"~40 min con Metro L1 → Museo + bus C63", de:"~40 Min. mit Metro L1 → Museo + Bus C63" },
         sempreAperto: false,
         ticketInfo: {
             orari: [
@@ -467,7 +467,7 @@ const POI_DATA = [
             fr: "Le Musée d’Art Contemporain Donnaregina (MADRE) est le principal musée d’art contemporain de Naples. Logis dans un palazzo du XIXe siècle, il présente une collection permanente avec des grands noms internationaux et des expositions temporaires.",
             es: "El Museo de Arte Contemporáneo Donnaregina (MADRE) es el principal museo de arte contemporáneo de Nápoles. Alojado en un palacio del siglo XIX, presenta una colección permanente con grandes nombres internacionales y exposiciones temporales.", de:"Das Museum für zeitgenössische Kunst Donnaregina (MADRE) ist Neapels wichtigstes Museum für Gegenwartskunst. In einem Palazzo aus dem 19. Jahrhundert zeigt es eine Sammlung internationaler Größen — Jeff Koons, Damien Hirst, Richard Serra — und wechselnde Ausstellungen."
         },
-        distanza: { en:"~15 min walk", it:"~15 min a piedi", fr:"~15 min à pied", es:"~15 min a pie", de:"~15 Min. zu Fuß" },
+        distanza: { en:"~33 min walk", it:"~33 min a piedi", fr:"~33 min à pied", es:"~33 min a pie", de:"~33 Min. zu Fuß" },
         sempreAperto: false,
         ticketInfo: {
             orari: [
@@ -491,7 +491,7 @@ const POI_DATA = [
             fr: "La place au sommet de la colline entre la forteresse étoilée et la Certosa di San Martino offre le panorama le plus icônique de Naples. Le musée de la Certosa abrite un art baroque remarquable, des crèches historiques et une collection de navires.",
             es: "La plaza en la cima de la colina entre la fortaleza estrellada y la Certosa di San Martino ofrece el panorama más icónico de Nápoles. El museo de la Certosa alberga notable arte barroco, belenes históricos y una colección de embarcaciones.", de:"Der Platz auf dem Hügel zwischen der Sternfestung und dem Kloster Certosa di San Martino bietet das berühmteste Panorama Neapels. Das Museum der Certosa zeigt bedeutende Barockkunst, Weihnachtskrippen und eine historische Schiffssammlung."
         },
-        distanza: { en:"~20 min by funicular", it:"~20 min in funicolare", fr:"~20 min en funiculaire", es:"~20 min en funicular", de:"~20 Min. mit der Standseilbahn" },
+        distanza: { en:"~25 min by Funicolare Centrale", it:"~25 min con la Funicolare Centrale", fr:"~25 min avec le Funiculaire Central", es:"~25 min con el Funicular Central", de:"~25 Min. mit der Funicolare Centrale" },
         sempreAperto: false,
         ticketInfo: {
             orari: [
@@ -515,7 +515,7 @@ const POI_DATA = [
             fr: "Un palais baroque construit en 1738 par l’architecte Ferdinando Sanfelice, célèbre pour son impressionnant ‘escalier à naca’ — une double rampe extérieure avec des ailes arquées spectaculaires. Un chef-d’œuvre de l’architecture civile napolitaine.",
             es: "Un palacio barroco construido en 1738 por el arquitecto Ferdinando Sanfelice, famoso por su impresionante ‘escalera a naca’ — una doble rampa exterior con espectaculares alas arqueadas. Una obra maestra de la arquitectura civil napolitana.", de:"Ein Barockpalast, 1738 vom Architekten Ferdinando Sanfelice erbaut, berühmt für seine atemberaubende „Flügeltreppe“ (scala a ’naca) — eine doppelläufige Außentreppe mit dramatischen Bögen. Ein Meisterwerk neapolitanischer Profanarchitektur."
         },
-        distanza: { en:"~15 min walk", it:"~15 min a piedi", fr:"~15 min à pied", es:"~15 min a pie", de:"~15 Min. zu Fuß" },
+        distanza: { en:"~32 min walk", it:"~32 min a piedi", fr:"~32 min à pied", es:"~32 min a pie", de:"~32 Min. zu Fuß" },
         sempreAperto: true
     },
     {
@@ -527,7 +527,7 @@ const POI_DATA = [
             fr: "La colline la plus ancienne de Naples, o\u00F9 fut fond\u00E9e au VIIe si\u00E8cle av. J.-C. la colonie grecque de Parthenope. Elle offre aujourd\u2019hui l\u2019une des terrasses panoramiques les plus spectaculaires et m\u00E9connues sur le golfe, le Castel dell\u2019Ovo et le V\u00E9suve.",
             es: "La colina m\u00E1s antigua habitada de N\u00E1poles, donde en el siglo VII a.C. se fund\u00F3 la colonia griega de Partenope. Hoy ofrece una de las terrazas panor\u00E1micas m\u00E1s espectaculares y menos conocidas sobre el golfo, el Castel dell\u2019Ovo y el Vesubio.", de:"Der älteste bewohnte Hügel Neapels, wo im 7. Jahrhundert v. Chr. die griechische Kolonie Parthenope gegründet wurde. Heute eine der spektakulärsten und weniger bekannten Aussichtsterrassen über den Golf, das Castel dell'Ovo und den Vesuv."
         },
-        distanza: { en:"~30 min walk", it:"~30 min a piedi", fr:"~30 min \u00E0 pied", es:"~30 min a pie", de:"~30 Min. zu Fuß" },
+        distanza: { en:"~14 min walk", it:"~14 min a piedi", fr:"~14 min à pied", es:"~14 min a pie", de:"~14 Min. zu Fuß" },
         sempreAperto: true
     },
     {
@@ -540,7 +540,7 @@ const POI_DATA = [
             fr: "Les plus grandes et importantes catacombes pal\u00E9ochr\u00E9tiennes du sud de l\u2019Italie, datant du IIe si\u00E8cle apr. J.-C. Creus\u00E9es dans le tuf de la colline du Rione Sanit\u00E0, elles conservent d\u2019extraordinaires fresques, mosa\u00EFques et tombeaux d\u2019\u00E9v\u00EAques et de martyrs. Une visite guid\u00E9e d\u2019environ 45 min r\u00E9v\u00E8le 2000 ans d\u2019histoire napolitaine souterraine.",
             es: "Las catacumbas paleocristianas m\u00E1s grandes e importantes del sur de Italia, que datan del siglo II d.C. Excavadas en la toba de la colina del Rione Sanit\u00E0, conservan extraordinarios frescos, mosaicos y tumbas de obispos y m\u00E1rtires. Una visita guiada de unos 45 minutos revela 2000 a\u00F1os de historia napolitana bajo tierra.", de:"Die größten und bedeutendsten frühchristlichen Katakomben Süditaliens, aus dem 2. Jahrhundert n. Chr. In den Tuff des Hügels im Rione Sanità gehauen, bergen sie außergewöhnliche Fresken, Mosaike und Gräber von Bischöfen und Märtyrern. Eine etwa 45-minütige Führung zeigt 2000 Jahre neapolitanische Geschichte unter der Erde."
         },
-        distanza: { en:"~25 min walk or Metro L1 \u2192 Materdei + 10 min walk", it:"~25 min a piedi o Metro L1 \u2192 Materdei + 10 min", fr:"~25 min \u00E0 pied ou M\u00E9tro L1 \u2192 Materdei + 10 min", es:"~25 min a pie o Metro L1 \u2192 Materdei + 10 min", de:"~25 Min. zu Fuß oder Metro L1 → Materdei + 10 Min. zu Fuß" },
+        distanza: { en:"~38 min walk or Metro L1 → Materdei + 16 min walk", it:"~38 min a piedi o Metro L1 → Materdei + 16 min", fr:"~38 min à pied ou Métro L1 → Materdei + 16 min", es:"~38 min a pie o Metro L1 → Materdei + 16 min", de:"~38 Min. zu Fuß oder Metro L1 → Materdei + 16 Min. zu Fuß" },
         sempreAperto: false,
         ticketInfo: {
             orari: [{ giorni:{ en:"Every day", it:"Tutti i giorni", fr:"Tous les jours", es:"Todos los d\u00EDas", de:"Täglich" }, ore:"10:00 \u2013 17:00" }],
@@ -562,7 +562,7 @@ const POI_DATA = [
             fr: "Un joyau cach\u00E9 de Naples : une petite \u00E9glise baroque qui abrite l'une des peintures les plus importantes du XVIIe si\u00E8cle \u2014 les 'Sept Actes de Mis\u00E9ricorde' du Caravage (1607), peintes pour cette chapelle m\u00EAme. Le dramatique clair-obscur et l'intensit\u00E9 \u00E9motionnelle de cette toile sont saisissants. La galerie sup\u00E9rieure conserve aussi des \u0153uvres de Luca Giordano et Jusepe de Ribera.",
             es: "Una joya oculta de N\u00E1poles: una peque\u00F1a iglesia barroca que alberga una de las pinturas m\u00E1s importantes del siglo XVII \u2014 las 'Siete Obras de Misericordia' de Caravaggio (1607), pintadas para esta misma capilla. El dram\u00E1tico claroscuro y la intensidad emocional de este lienzo son impresionantes. La galer\u00EDa superior tambi\u00E9n contiene obras de Luca Giordano y Jusepe de Ribera.", de:"Ein verstecktes Juwel Neapels: eine kleine Barockkirche mit einem der wichtigsten Gemälde des 17. Jahrhunderts — Caravaggios „Die sieben Werke der Barmherzigkeit“ (1607), eigens für diese Kapelle gemalt. Das dramatische Helldunkel und die Intensität dieses einen Bildes sind atemberaubend. In der oberen Galerie hängen außerdem Werke von Luca Giordano und Jusepe de Ribera."
         },
-        distanza: { en:"~10 min walk", it:"~10 min a piedi", fr:"~10 min \u00E0 pied", es:"~10 min a pie", de:"~10 Min. zu Fuß" },
+        distanza: { en:"~26 min walk", it:"~26 min a piedi", fr:"~26 min à pied", es:"~26 min a pie", de:"~26 Min. zu Fuß" },
         sempreAperto: false,
         ticketInfo: {
             orari: [

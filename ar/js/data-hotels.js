@@ -15,7 +15,7 @@ const HOTELS = {
         marker: "img/marker-galleria.png", // la corona del logo, per il segnaposto rotondo
         gold: "#B68300",                   // oro del sito ufficiale: sostituisce l'oro del Soul Art in tutta la guida
         coor: [40.838388446730654, 14.249294962354945],   // posizione esatta data da Raffaele
-        handDistances: false,             // distanze a piedi calcolate dalla posizione dell'hotel
+        handDistances: true,              // tempi scritti in data-poi.js, da percorsi a piedi reali partendo dall'Art Resort
         phone: { href: "tel:+390814976224", label: "+39 081-4976224" },   // dal sito ufficiale
         whatsapp: { href: "https://wa.me/393939124002", label: "+39 393-9124002" },
         addressQuery: "Galleria Umberto I 83 Napoli",
