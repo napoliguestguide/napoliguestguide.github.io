@@ -232,10 +232,10 @@ const hotelMarker = L.marker(HOTEL.coor, { icon:hotelIcon, zIndexOffset:1000 }).
 // ── ANIMAZIONE DI APERTURA ────────────────────────────────────────────────────
 // Il logo dello splash si rimpicciolisce e vola sul segnaposto dell'hotel, che compare
 // all'arrivo; poi gli altri luoghi si accendono intorno. Tempi in ms dall'apertura della pagina.
-const INTRO_FLIGHT_START = 1050;
-const INTRO_FLIGHT_MS = 950;
-const INTRO_LANDING = 1850;
-const INTRO_HOTEL_PANEL = 3000;
+const INTRO_FLIGHT_START = 1900;
+const INTRO_FLIGHT_MS = 1400;
+const INTRO_LANDING = 3050;
+const INTRO_HOTEL_PANEL = 4300;
 const introPlaying = document.documentElement.classList.contains("intro");
 let introInteracted = false;
 
@@ -254,7 +254,7 @@ let introInteracted = false;
     }, { once:true, passive:true }));
     setTimeout(flyLogoToHotel, Math.max(0, INTRO_FLIGHT_START - performance.now()));
     const splash = document.getElementById("splash");
-    setTimeout(() => { splash.style.display = "none"; }, Math.max(0, 2600 - performance.now()));
+    setTimeout(() => { splash.style.display = "none"; }, Math.max(0, 4100 - performance.now()));
 })();
 
 function flyLogoToHotel() {
