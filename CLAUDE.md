@@ -229,7 +229,8 @@ Su telefono zoom e "i" si nascondono mentre è aperto un pannello (Hotel, Luoghi
 - Il QR stampato del Soul Art apre `https://napoliguestguide.github.io/?qr=reception`. **Non cambiare né togliere `?qr=`**: il cartello è stampato. Per un altro posto si fa un altro QR con un altro nome (`?qr=camera`: minuscole, numeri e trattini), senza toccare il codice.
 - `countQrScan()` in `app.js` manda ogni apertura con `?qr=` a GoatCounter (`QR_COUNTER_URL`, vuoto = nessun conteggio) come pagina `/qr/<posto>`, poi toglie `?qr` dall'indirizzo. Le aperture normali non si contano. Funziona solo sul sito vero, non in locale.
 - `ns=true` conta ogni scansione: senza, GoatCounter unirebbe i telefoni uguali collegati allo stesso Wi-Fi.
-- Statistiche: https://soulartguide.goatcounter.com (account di Raffaele). Nessun cookie; la riga sulla privacy è in fondo alla scheda Hotel (`privacy_note` in `HOTEL_STRINGS`). Solo Soul Art: l'AR non ha il conteggio.
+- Statistiche: https://soulartguide.goatcounter.com (account di Raffaele). Nessun cookie; la riga sulla privacy è in fondo alla scheda Hotel (`privacy_note` in `HOTEL_STRINGS`).
+- **Art Resort**: stesso account e stesso codice (in `ar/js/app.js`), ma le scansioni finiscono su `/qr/ar-<posto>`. Il QR dell'AR apre `https://napoliguestguide.github.io/ar/?qr=reception` → riga `/qr/ar-reception`.
 
 ---
 
