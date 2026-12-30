@@ -11,7 +11,7 @@ const HOTELS = {
     galleria: {
         name: "Art Resort Galleria Umberto",
         short: "Art Resort",
-        logo: "img/logo-galleria.png",   // logo del sito ufficiale (artresortgalleriaumberto.com), oro su bianco
+        logo: "img/logo-galleria.png",   // logo dato da Raffaele (dicembre 2026), oro su fondo trasparente, 1200×424
         marker: "img/marker-galleria.png", // la corona del logo, per il segnaposto rotondo
         gold: "#B68300",                   // oro del sito ufficiale: sostituisce l'oro del Soul Art in tutta la guida
         coor: [40.838388446730654, 14.249294962354945],   // posizione esatta data da Raffaele
