@@ -226,6 +226,19 @@ Su telefono zoom e "i" si nascondono mentre è aperto un pannello (Hotel, Luoghi
 
 ## Scansioni del QR (GoatCounter)
 
+**Regola: ogni volta che si parla di QR, di cartelli o del link di una guida, dare subito a Raffaele, senza che lo chieda, il link del resoconto e i link dei QR di questa tabella.** Se si crea un QR nuovo, aggiungere qui la sua riga.
+
+Resoconto (sezione "Pagine"): https://soulartguide.goatcounter.com
+
+| Cartello | Link nel QR | Riga nel resoconto |
+|---|---|---|
+| Soul Art, reception | https://napoliguestguide.github.io/?qr=reception | `/qr/reception` |
+| Art Resort, cavaliere verticale 20×30 cm | https://napoliguestguide.github.io/ar/?qr=20x30 | `/qr/ar-20x30` |
+| Art Resort, cavaliere verticale 10×15 cm | https://napoliguestguide.github.io/ar/?qr=10x15 | `/qr/ar-10x15` |
+| Art Resort, orizzontale 21×7,4 cm | https://napoliguestguide.github.io/ar/?qr=reception | `/qr/ar-reception` |
+
+Una riga compare solo dopo la prima scansione. `/qr/prova` è una prova. Aprire questi link conta come una scansione.
+
 - Il QR stampato del Soul Art apre `https://napoliguestguide.github.io/?qr=reception`. **Non cambiare né togliere `?qr=`**: il cartello è stampato. Per un altro posto si fa un altro QR con un altro nome (`?qr=camera`: minuscole, numeri e trattini), senza toccare il codice.
 - `countQrScan()` in `app.js` manda ogni apertura con `?qr=` a GoatCounter (`QR_COUNTER_URL`, vuoto = nessun conteggio) come pagina `/qr/<posto>`, poi toglie `?qr` dall'indirizzo. Le aperture normali non si contano. Funziona solo sul sito vero, non in locale.
 - `ns=true` conta ogni scansione: senza, GoatCounter unirebbe i telefoni uguali collegati allo stesso Wi-Fi.
