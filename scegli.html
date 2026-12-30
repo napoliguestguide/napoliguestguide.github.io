@@ -20,8 +20,8 @@
             font-family:"Helvetica Neue", Helvetica, Arial, sans-serif; }
         #bar { position:fixed; top:0; left:0; right:0; z-index:10; background:#1C1C1C;
             padding:env(safe-area-inset-top, 0px) 10px 0; height:var(--bar);
-            display:flex; align-items:center; justify-content:center; box-sizing:content-box; }
-        #switch { position:relative; display:flex; width:min(100%, 360px); height:36px;
+            display:flex; align-items:center; justify-content:center; gap:10px; box-sizing:content-box; }
+        #switch { position:relative; display:flex; flex:0 1 360px; min-width:0; height:36px;
             border-radius:18px; background:#2E2E2E; padding:3px; box-sizing:border-box; }
         #switch button { flex:1; position:relative; z-index:1; border:none; background:none; cursor:pointer;
             font-size:0.72rem; font-weight:500; line-height:1; font-family:inherit; letter-spacing:1.5px; text-transform:uppercase;
@@ -31,6 +31,11 @@
             background:#FFFFFF; transition:transform 0.25s ease, background 0.25s; }
         #switch.ar #knob { transform:translateX(100%); background:var(--gold); }
         #switch.ar button.on { color:#FFFFFF; }
+        #stats { flex:none; display:flex; align-items:center; gap:6px; height:36px; padding:0 13px; box-sizing:border-box;
+            border-radius:18px; background:#2E2E2E; color:#FFFFFF; font-size:0.75rem; font-weight:500; line-height:1;
+            text-decoration:none; white-space:nowrap; -webkit-tap-highlight-color:transparent; }
+        #stats span { display:none; }
+        @media (min-width:600px) { #stats span { display:inline; } }
         iframe { position:fixed; left:0; right:0; bottom:0; width:100%; border:0; background:#FFF;
             top:calc(var(--bar) + env(safe-area-inset-top, 0px)); height:calc(100% - var(--bar) - env(safe-area-inset-top, 0px)); }
         iframe[hidden] { display:none; }
@@ -43,6 +48,8 @@
             <button type="button" data-g="soul" role="tab">Soul Art</button>
             <button type="button" data-g="ar" role="tab">Art Resort</button>
         </div>
+        <!-- Scansioni dei QR: si apre in un'altra scheda, i numeri si vedono solo con l'account -->
+        <a id="stats" href="https://soulartguide.goatcounter.com" target="_blank" rel="noopener noreferrer" aria-label="Resoconto QR" title="Resoconto QR"><svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><rect x="1" y="7" width="3" height="6" rx="1"/><rect x="5.5" y="1" width="3" height="12" rx="1"/><rect x="10" y="4" width="3" height="9" rx="1"/></svg><div><span>Resoconto </span>QR</div></a>
     </div>
     <!-- Le due guide restano caricate: passando dall'una all'altra si ritrova il punto in cui si era -->
     <iframe id="g-soul" title="Soul Art Hotel – Guest Guide" hidden></iframe>

@@ -213,6 +213,7 @@ Su telefono zoom e "i" si nascondono mentre è aperto un pannello (Hotel, Luoghi
 ## Pagina di lavoro con lo switch (`scegli.html`)
 
 - https://napoliguestguide.github.io/scegli.html — solo per Raffaele, non collegata dalle guide (meta `noindex`): in alto uno switch Soul Art / Art Resort, sotto la guida scelta a tutto schermo (due `iframe`, ognuno con la sua guida: passando dall'una all'altra si ritrova il punto in cui si era). Ricorda l'ultima scelta (`localStorage` "guida-scelta"); `#ar` o `#soul` in fondo al link la forzano.
+- A destra dello switch il pulsante "Resoconto QR" (sul telefono solo "QR") apre GoatCounter in un'altra scheda; i numeri si vedono solo con l'account.
 - Non fa parte delle guide: non è nella cache dei Service Worker e non cambia né il Soul Art né l'AR.
 
 ## Suggerimenti degli ospiti (moduli Google)
