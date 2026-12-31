@@ -977,11 +977,13 @@ function renderNotices() {
         // Allerta meteo: titolo con il livello (gialla/arancione/rossa) e bordo del colore dell'allerta
         const meteo = a.tipo === "meteo";
         const level = meteo && NOTICE_LEVELS.includes(a.livello) ? a.livello : "";
-        const title = meteo ? '<strong class="notice-title">' + (level ? nu.levels[level] : nu.weather) + '</strong>' : "";
+        const title = meteo ? '<strong class="notice-title">' + (level ? nu.levels[level] : nu.weather) + '</strong>'
+            : a.titolo ? '<strong class="notice-title">' + escapeHtml(a.titolo[currentLang] || a.titolo.en || a.titolo.it) + '</strong>' : "";
         return '<div class="notice' + (meteo ? ' notice-meteo' : '') + (level ? ' notice-' + level : '') + '">'
-            + '<span class="notice-icon" aria-hidden="true">' + (meteo ? '\u26C8\uFE0F' : '\u26A0\uFE0F') + '</span><span class="notice-text">' + title
+            + '<span class="notice-icon" aria-hidden="true">' + (meteo ? '\u26C8\uFE0F' : escapeHtml(a.icona || '\u26A0\uFE0F')) + '</span><span class="notice-text">' + title
             + escapeHtml(a.testo[currentLang] || a.testo.en || a.testo.it)
-            + (meteo ? '<a class="notice-link" href="' + escapeHtml(a.link || ALLERTE_URL) + '" target="_blank" rel="noopener">' + nu.details + ' \u2192</a>' : '') + '</span>'
+            + (meteo ? '<a class="notice-link" href="' + escapeHtml(a.link || ALLERTE_URL) + '" target="_blank" rel="noopener">' + nu.details + ' \u2192</a>'
+                : a.link ? '<a class="notice-link" href="' + escapeHtml(a.link) + '" target="_blank" rel="noopener">' + escapeHtml(a.linkTesto || a.link) + ' \u2192</a>' : '') + '</span>'
             + '<button type="button" class="notice-close" data-id="' + escapeHtml(a.id) + '" aria-label="' + closeLabel + '">&times;</button></div>';
     }).join("");
     box.querySelectorAll(".notice-close").forEach(btn => btn.addEventListener("click", () => {
