@@ -69,9 +69,16 @@
         .transit-section-title { font-family:var(--font); font-size:1.1rem; font-weight:400; color:var(--dark); margin-bottom:10px; display:flex; align-items:center; gap:8px; }
         .transit-badge { display:inline-flex; align-items:center; justify-content:center; width:24px; height:24px; border-radius:6px; font-size:0.7rem; font-weight:400; color:white; flex-shrink:0; }
         .transit-line { background:var(--cream); border:1px solid #E0D8CC; border-radius:12px; padding:12px 14px; margin-bottom:8px; }
-        .transit-line-header { display:flex; align-items:center; gap:10px; margin-bottom:8px; }
+        .transit-line-header { display:flex; align-items:center; gap:10px; cursor:pointer; list-style:none; -webkit-tap-highlight-color:transparent; }
         .transit-line-name { font-size:0.78rem; font-weight:500; color:var(--dark); }
         .transit-line-sub { font-size:0.65rem; color:var(--text-muted); margin-top:1px; }
+        .transit-line-header::-webkit-details-marker { display:none; }
+        .transit-line-header::after { content:""; flex-shrink:0; width:7px; height:7px; margin:-3px 3px 0 auto; border-right:1.5px solid #999; border-bottom:1.5px solid #999; transform:rotate(45deg); transition:transform 0.2s; }
+        .transit-line[open] > .transit-line-header { margin-bottom:10px; }
+        .transit-line[open] > .transit-line-header::after { transform:rotate(225deg); margin-top:4px; }
+        .transit-closed { font-size:0.65rem; font-weight:600; color:#b71c1c; margin-top:3px; line-height:1.35; }
+        .transit-stops { display:flex; flex-wrap:wrap; gap:6px; margin-top:10px; }
+        .transit-stops button { font-family:var(--font); font-size:0.72rem; color:#2F6FD6; background:#FFF; border:1px solid #DDD; border-radius:14px; padding:6px 10px; cursor:pointer; }
         .transit-hours { display:grid; grid-template-columns:1fr 1fr; gap:6px; }
         .transit-hour-item { background:white; border-radius:8px; padding:7px 10px; }
         .transit-hour-label { font-size:0.55rem; letter-spacing:1.5px; text-transform:uppercase; color:var(--text-muted); display:block; margin-bottom:2px; }
@@ -85,13 +92,9 @@
         .transit-sched-row { font-size:0.74rem; color:var(--dark); padding:2px 0; }
         .transit-sched-row span:not(:first-child) { font-weight:500; font-variant-numeric:tabular-nums; }
         .transit-freq { margin-top:6px; font-size:0.68rem; color:#666; display:flex; align-items:center; gap:5px; }
-        .transit-text { margin-top:7px; font-size:0.72rem; color:#555; line-height:1.5; } .transit-text a { color:inherit; }
+        .transit-text { margin-top:7px; font-size:0.72rem; color:#555; line-height:1.5; } .transit-text a { color:inherit; } .transit-text b { font-weight:600; }
         .transit-taxi .transit-sched-row { grid-template-columns:1fr auto; }
         .transit-freq::before { content:""; display:block; width:6px; height:6px; border-radius:50%; background:var(--gold); flex-shrink:0; }
-        .transit-tip { background:rgba(201,168,76,0.1); border:1px solid rgba(201,168,76,0.3); border-radius:10px; padding:10px 12px; margin-top:14px; font-size:0.72rem; color:#6B5B2E; line-height:1.55; }
-        .transit-tip b { font-weight:600; }
-        .transit-tip strong { display:block; font-size:0.6rem; letter-spacing:1.5px; text-transform:uppercase; color:var(--gold); margin-bottom:4px; }
-        .transit-divider { height:1px; background:#E0D8CC; margin:16px 0; }
         #poi-list { flex:1; overflow-y:auto; padding:8px 0; }
         #poi-list::-webkit-scrollbar { width:3px; }
         #poi-list::-webkit-scrollbar-thumb { background:var(--gold-light); border-radius:2px; }
@@ -282,9 +285,6 @@
         .transit-sched-head span:first-child, .transit-sched-row { color: var(--pt); }
         .transit-freq                   { color: var(--pm); }
         .transit-freq::before           { background: var(--pa); }
-        .transit-tip                    { background: #F4F4F4; border-color: #CCCCCC; color: #555; }
-        .transit-tip strong             { color: var(--pa); }
-        .transit-divider                { background: var(--pb2); }
 
         /* Mobile panel e tab bar */
         #mobile-panel                   { background: var(--pb); }

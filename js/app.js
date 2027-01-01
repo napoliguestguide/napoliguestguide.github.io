@@ -509,12 +509,14 @@ function renderTransit(lang) {
     function renderGroup(sectionTitle, lines) {
         html += '<div class="transit-section"><div class="transit-section-title">' + sectionTitle + '</div>';
         lines.forEach(l => {
-            html += '<div class="transit-line">';
-            html += '<div class="transit-line-header">';
+            // Voce chiusa: si vede solo il nome, toccandola si aprono orari e fermate (una aperta per volta)
+            html += '<details class="transit-line" name="trasporti">';
+            html += '<summary class="transit-line-header">';
             const lineStyle = STATION_STYLE[l.icon];
             html += '<span class="transit-badge" style="background:' + lineStyle.bg + ';color:' + lineStyle.fg + ';border-radius:6px;font-size:0.58rem">' + l.icon + '</span>';
             html += '<div><div class="transit-line-name">' + (l.name[lang]||l.name.en) + '</div>';
-            html += '<div class="transit-line-sub">' + (l.sub[lang]||l.sub.en) + '</div></div></div>';
+            html += '<div class="transit-line-sub">' + (l.sub[lang]||l.sub.en) + '</div>'
+                + (l.closureNote ? '<div class="transit-closed">\u26A0\uFE0F ' + (l.closureNote[lang]||l.closureNote.en) + '</div>' : '') + '</div></summary>';
             if (l.schedule && !l.schedule[0].rows) {
                 // Tabella semplice: una riga per gruppo di giorni
                 html += '<div class="transit-schedule"><div class="transit-sched-group"><div class="transit-sched-head"><span></span><span>' + tu.first + '</span><span>' + tu.last + '</span></div>';
@@ -540,21 +542,14 @@ function renderTransit(lang) {
                 html += '</div>';
             }
             html += '<div class="transit-freq">' + (l.freq[lang]||l.freq.en) + '</div>';
-            if (l.closureNote) html += '<div style="font-size:0.7rem;font-weight:600;color:#b71c1c;background:#fdecea;border-left:3px solid #b71c1c;border-radius:4px;padding:5px 8px;margin-top:7px">\u26A0\uFE0F ' + (l.closureNote[lang]||l.closureNote.en) + '</div>';
             if (l.note) html += '<div style="font-size:0.65rem;color:#888;margin-top:5px;font-style:italic">\u2139\uFE0F ' + (l.note[lang]||l.note.en) + '</div>';
             // Fermate: clic centra la mappa sulla stazione
             const lineStops = TRANSIT_STATIONS.filter(s => s.type === l.icon);
             if (lineStops.length) {
-                html += '<div style="margin-top:9px;border-top:1px solid rgba(0,0,0,0.07);padding-top:7px">';
-                lineStops.forEach(stop => {
-                    const idx = TRANSIT_STATIONS.indexOf(stop);
-                    html += '<div onclick="goToStation(' + idx + ')" style="padding:3px 0;cursor:pointer">';
-                    html += '<span style="font-size:0.78rem;color:#4285F4">' + stop.label + '</span>';
-                    html += '</div>';
-                });
-                html += '</div>';
+                html += '<div class="transit-stops">' + lineStops.map(stop =>
+                    '<button type="button" onclick="goToStation(' + TRANSIT_STATIONS.indexOf(stop) + ')">' + stop.label + '</button>').join('') + '</div>';
             }
-            html += '</div>';
+            html += '</details>';
         });
         html += '</div>';
     }
@@ -563,25 +558,23 @@ function renderTransit(lang) {
     function renderAirport() {
         const au = AIRPORT_UI[lang] || AIRPORT_UI.en;
         const euro = p => lang === 'en' ? '\u20AC' + p.replace(',', '.') : p + '\u00A0\u20AC';
-        const head = (name, sub) => '<div class="transit-line-header"><div><div class="transit-line-name">' + name + '</div><div class="transit-line-sub">' + sub + '</div></div></div>';
+        const head = (name, sub) => '<summary class="transit-line-header"><div><div class="transit-line-name">' + name + '</div><div class="transit-line-sub">' + sub + '</div></div></summary>';
         html += '<div class="transit-section" id="transit-airport"><div class="transit-section-title"><span aria-hidden="true">\u2708\uFE0F</span>' + au.title + '</div>';
-        html += '<div class="transit-line">' + head('Alibus', au.sub)
+        html += '<details class="transit-line" name="trasporti">' + head('Alibus', au.sub)
             + '<div class="transit-schedule"><div class="transit-sched-group"><div class="transit-sched-head"><span></span><span>' + au.first + '</span><span>' + au.last + '</span></div>'
             + AIRPORT.rows.map(r => '<div class="transit-sched-row"><span>' + au.from + ' ' + (r.from[lang]||r.from.en) + '</span><span>' + r.first + '</span><span>' + r.last + '</span></div>').join('')
             + '</div></div><div class="transit-freq">' + au.freq + '</div>'
-            + '<div class="transit-text">' + au.ticket + '</div><div class="transit-text"><strong>' + (AIRPORT.hotel[lang]||AIRPORT.hotel.en) + '</strong></div></div>';
-        html += '<div class="transit-line">' + head(au.taxi, au.taxiSub)
+            + '<div class="transit-text">' + au.ticket + '</div><div class="transit-text"><strong>' + (AIRPORT.hotel[lang]||AIRPORT.hotel.en) + '</strong></div></details>';
+        html += '<details class="transit-line" name="trasporti">' + head(au.taxi, au.taxiSub)
             + '<div class="transit-schedule"><div class="transit-sched-group transit-taxi">'
             + AIRPORT.taxi.map(r => '<div class="transit-sched-row"><span>' + (r.da[lang]||r.da.en) + ' \u2194 Hotel</span><span>' + euro(r.prezzo) + '</span></div>').join('')
-            + '</div></div><div class="transit-text">' + au.note + ' <a href="' + TAXI_URL + '" target="_blank" rel="noopener">' + au.link + ' \u2192</a></div></div></div>';
+            + '</div></div><div class="transit-text">' + au.note + ' <a href="' + TAXI_URL + '" target="_blank" rel="noopener">' + au.link + ' \u2192</a></div></details></div>';
     }
 
     renderAirport();
-    html += '<div class="transit-divider"></div>';
     renderGroup('<span class="transit-badge" style="background:var(--pa);margin-right:4px">M</span>' + tu.metro, TRANSIT.metro.lines);
-    html += '<div class="transit-divider"></div>';
     renderGroup('<span class="transit-badge" style="background:' + STATION_STYLE.FC.bg + ';color:' + STATION_STYLE.FC.fg + ';margin-right:4px">F</span>' + tu.funicolare, TRANSIT.funicolare.lines);
-    html += '<div class="transit-tip"><strong>' + tu.tipTitle + '</strong>' + tu.tip + '</div>';
+    html += '<details class="transit-line" name="trasporti"><summary class="transit-line-header"><div class="transit-line-name">' + tu.tipTitle + '</div></summary><div class="transit-text">' + tu.tip + '</div></details>';
 
     document.getElementById("panel-tab-transit").innerHTML = html;
 }
