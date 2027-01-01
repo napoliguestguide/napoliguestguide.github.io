@@ -8,7 +8,7 @@ const TRANSIT = {
         lines: [
             {
                 name: { en:"Line 1 \u2013 Piscinola / Centro Direzionale", it:"Linea 1 \u2013 Piscinola / Centro Direzionale", fr:"Ligne 1 \u2013 Piscinola / Centro Direzionale", es:"L\u00EDnea 1 \u2013 Piscinola / Centro Direzionale", de:"Linie 1 – Piscinola / Centro Direzionale" },
-                sub:  { en:"Vomero \u00B7 Chiaia \u00B7 City Centre", it:"Vomero \u00B7 Chiaia \u00B7 Centro", fr:"Vomero \u00B7 Chiaia \u00B7 Centre-ville", es:"Vomero \u00B7 Chiaia \u00B7 Centro", de:"Vomero · Chiaia · Zentrum" },
+                sub:  { en:"Vomero · City Centre · Central Station", it:"Vomero · Centro · Stazione Centrale", fr:"Vomero · Centre-ville · Gare Centrale", es:"Vomero · Centro · Estación Central", de:"Vomero · Zentrum · Hauptbahnhof" },
                 icon:"M1",
                 first:"6:00", last:"23:00",
                 // Orari per giorni e capolinea: se c'è "schedule" il pannello mostra questa tabella al posto di Prima/Ultima

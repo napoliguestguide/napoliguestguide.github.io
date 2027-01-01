@@ -484,7 +484,7 @@ const POI_DATA = [
     },
     {
         id: "sanmartino", cat: "nature", coor: [40.844199867634934, 14.240761914556685],
-        nome: { en:"Castel Sant’Elmo & Piazza San Martino", it:"Castel Sant’Elmo e P.za San Martino", fr:"Castel Sant’Elmo & Place San Martino", es:"Castel Sant’Elmo y Plaza San Martino", de:"Castel Sant’Elmo e P.za San Martino" },
+        nome: { en:"Certosa & Piazza San Martino", it:"Certosa e P.za San Martino", fr:"Certosa & Place San Martino", es:"Certosa y Plaza San Martino", de:"Certosa e P.za San Martino" },
         desc: {
             en: "The hilltop piazza between the star fortress and the Certosa di San Martino monastery offers the most iconic panorama of Naples. The Certosa museum houses remarkable Baroque art, Christmas cribs and a historic ship collection.",
             it: "La piazza in cima alla collina tra la fortezza stellata e la Certosa di San Martino offre il panorama più iconico su Napoli. Il museo della Certosa ospita notevole arte barocca, presepi storici e una collezione di imbarcazioni d’epoca.",
@@ -500,7 +500,6 @@ const POI_DATA = [
             ],
             biglietti: [
                 { tipo:{ en:"Certosa (full)", it:"Certosa (intero)", fr:"Certosa (plein)", es:"Certosa (normal)", de:"Certosa (regulär)" }, prezzo:"€6" },
-                { tipo:{ en:"Castel Sant’Elmo", it:"Castel Sant’Elmo", fr:"Castel Sant’Elmo", es:"Castel Sant’Elmo", de:"Castel Sant’Elmo" }, prezzo:"€5" },
                 { tipo:{ en:"Piazza (panorama)", it:"Piazza (panorama)", fr:"Place (panorama)", es:"Plaza (panorama)", de:"Platz (Aussicht)" }, prezzo:"Free" }
             ],
             note: { en:"Combined ticket Castel + Certosa: €8. Reach via Funicolare Centrale or Metro L1 (Vanvitelli)", it:"Biglietto combinato Castel + Certosa: €8. Raggiungibile con Funicolare Centrale o Metro L1 (Vanvitelli)", fr:"Billet combiné Castel + Certosa : €8. Accessible par le Funiculaire Central ou le Métro L1 (Vanvitelli)", es:"Entrada combinada Castel + Certosa: €8. Accesible en Funicular Central o Metro L1 (Vanvitelli)", de:"Kombiticket Castel + Certosa: 8 €. Erreichbar mit der Funicolare Centrale oder der Metro L1 (Vanvitelli)" }
@@ -909,10 +908,10 @@ const WIKI_PAGES = {
     "Chiesa del Gesù Nuovo": "Gesù_Nuovo",
     "Église du Gesù Nuovo": "Gesù_Nuovo",
     "Iglesia del Gesú Nuevo": "Gesú_Nuevo",
-    "Castel Sant’Elmo & Piazza San Martino": "Certosa_di_San_Martino",
-    "Castel Sant’Elmo e P.za San Martino": "Certosa_di_San_Martino",
-    "Castel Sant’Elmo & Place San Martino": "Certosa_di_San_Martino",
-    "Castel Sant’Elmo y Plaza San Martino": "Certosa_di_San_Martino",
+    "Certosa & Piazza San Martino": "Certosa_di_San_Martino",
+    "Certosa e P.za San Martino": "Certosa_di_San_Martino",
+    "Certosa & Place San Martino": "Certosa_di_San_Martino",
+    "Certosa y Plaza San Martino": "Certosa_di_San_Martino",
     "Monte Echia": "Monte_Echia"
 };
 
