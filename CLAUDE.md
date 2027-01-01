@@ -272,6 +272,8 @@ Coordinate: `[40.844445798762386, 14.2496106966444]` (in `js/app.js` → `const 
 ## Trasporti (`data-transit.js`)
 
 - `TRANSIT` → dati linee metro/funicolare (orari, frequenze, chiusure)
+- `AIRPORT` / `AIRPORT_UI` → sezione Aeroporto in cima ai Trasporti (Alibus e taxi a tariffa fissa): fonti ufficiali anm.it/s/alibus e tariffario PDF del Comune (`TAXI_URL`); `AIRPORT.hotel` è il consiglio per arrivare a ciascun hotel, diverso nelle due guide
+- La Linea 6 non va aggiunta ai Trasporti (scelta dell'utente)
 - `TRANSIT_UI` → etichette multilingua pannello trasporti
 - `TRANSIT_STATIONS` → coordinate fermate per i marker sulla mappa
 - `STATION_STYLE` → colori e label di linee e fermate (M1 giallo, M2 blu, funicolari arancione): unico punto da cui cambiarli

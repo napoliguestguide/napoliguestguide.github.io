@@ -28,6 +28,7 @@ const HOTEL_STRINGS = {
         wifi_desc: "Free Wi-Fi throughout the hotel. Ask at reception for the password.",
         checkin_title: "Check-in / Check-out",
         checkin_desc: "Check-in from 14:00 \u2022 Check-out by 11:00",
+        breakfast_title: "Breakfast", breakfast_desc: "From 7:00 to 10:00",
         credits_title: "Photo credits",
         credits_intro: "Map photos from Wikimedia Commons. Tap a place to see the original.",
         suggest_title: "Suggestions",
@@ -50,6 +51,7 @@ const HOTEL_STRINGS = {
         wifi_desc: "Wi-Fi gratuito in tutto l\u2019hotel. Chiedere la password in reception.",
         checkin_title: "Check-in / Check-out",
         checkin_desc: "Check-in dalle 14:00 \u2022 Check-out entro le 11:00",
+        breakfast_title: "Colazione", breakfast_desc: "Dalle 7:00 alle 10:00",
         credits_title: "Crediti foto",
         credits_intro: "Foto dei segnaposto da Wikimedia Commons. Tocca un luogo per vedere l\u2019originale.",
         suggest_title: "Suggerimenti",
@@ -72,6 +74,7 @@ const HOTEL_STRINGS = {
         wifi_desc: "Wi-Fi gratuit dans tout l\u2019h\u00F4tel. Demandez le mot de passe \u00E0 la r\u00E9ception.",
         checkin_title: "Check-in / Check-out",
         checkin_desc: "Check-in \u00E0 partir de 14h00 \u2022 Check-out avant 11h00",
+        breakfast_title: "Petit-déjeuner", breakfast_desc: "De 7h00 à 10h00",
         credits_title: "Cr\u00E9dits photo",
         credits_intro: "Photos des rep\u00E8res\u00A0: Wikimedia Commons. Touchez un lieu pour voir l\u2019original.",
         suggest_title: "Suggestions",
@@ -94,6 +97,7 @@ const HOTEL_STRINGS = {
         wifi_desc: "Wi-Fi gratuito en todo el hotel. Pide la contrase\u00F1a en recepci\u00F3n.",
         checkin_title: "Check-in / Check-out",
         checkin_desc: "Check-in desde las 14:00 \u2022 Check-out antes de las 11:00",
+        breakfast_title: "Desayuno", breakfast_desc: "De 7:00 a 10:00",
         credits_title: "Cr\u00e9ditos de las fotos",
         credits_intro: "Fotos de los marcadores: Wikimedia Commons. Toca un lugar para ver el original.",
         suggest_title: "Sugerencias",
@@ -116,6 +120,7 @@ const HOTEL_STRINGS = {
         wifi_desc: "Kostenloses WLAN im ganzen Hotel. Das Passwort erhalten Sie an der Rezeption.",
         checkin_title: "Check-in / Check-out",
         checkin_desc: "Check-in ab 14:00 \u2022 Check-out bis 11:00",
+        breakfast_title: "Frühstück", breakfast_desc: "Von 7:00 bis 10:00 Uhr",
         credits_title: "Fotonachweis",
         credits_intro: "Fotos der Karte von Wikimedia Commons. Tippen Sie auf einen Ort, um das Original zu sehen.",
         suggest_title: "Vorschl\u00E4ge",
@@ -164,6 +169,17 @@ function renderHotelInfo(lang) {
                     </div>
                 </div>
             </div>
+            <div class="hotel-info-card">
+                <div class="hotel-info-row">
+                    <div class="hotel-info-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3.5v3M12.5 3.5v3"/></svg>
+                    </div>
+                    <div class="hotel-info-text">
+                        <h4>${s.breakfast_title}</h4>
+                        <p>${s.breakfast_desc}</p>
+                    </div>
+                </div>
+            </div>
         </div>
 
         <div class="hotel-info-section">
@@ -176,7 +192,7 @@ function renderHotelInfo(lang) {
 
         <div class="hotel-info-section">
             <div class="hotel-info-title">${s.contacts_title}</div>
-            <a class="hotel-contact-btn" href="tel:+390811847088">
+            <a class="hotel-contact-btn" href="tel:+3908118470880">
                 <div class="hotel-contact-icon phone">
                     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
                 </div>

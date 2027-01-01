@@ -559,6 +559,25 @@ function renderTransit(lang) {
         html += '</div>';
     }
 
+    // Aeroporto: Alibus (orari, biglietto, consiglio per l'hotel) e taxi a tariffa fissa (AIRPORT in data-transit.js)
+    function renderAirport() {
+        const au = AIRPORT_UI[lang] || AIRPORT_UI.en;
+        const euro = p => lang === 'en' ? '\u20AC' + p.replace(',', '.') : p + '\u00A0\u20AC';
+        const head = (name, sub) => '<div class="transit-line-header"><div><div class="transit-line-name">' + name + '</div><div class="transit-line-sub">' + sub + '</div></div></div>';
+        html += '<div class="transit-section" id="transit-airport"><div class="transit-section-title"><span aria-hidden="true">\u2708\uFE0F</span>' + au.title + '</div>';
+        html += '<div class="transit-line">' + head('Alibus', au.sub)
+            + '<div class="transit-schedule"><div class="transit-sched-group"><div class="transit-sched-head"><span></span><span>' + au.first + '</span><span>' + au.last + '</span></div>'
+            + AIRPORT.rows.map(r => '<div class="transit-sched-row"><span>' + au.from + ' ' + (r.from[lang]||r.from.en) + '</span><span>' + r.first + '</span><span>' + r.last + '</span></div>').join('')
+            + '</div></div><div class="transit-freq">' + au.freq + '</div>'
+            + '<div class="transit-text">' + au.ticket + '</div><div class="transit-text"><strong>' + (AIRPORT.hotel[lang]||AIRPORT.hotel.en) + '</strong></div></div>';
+        html += '<div class="transit-line">' + head(au.taxi, au.taxiSub)
+            + '<div class="transit-schedule"><div class="transit-sched-group transit-taxi"><div class="transit-sched-head"><span></span>' + au.cols.map(c => '<span>' + c + '</span>').join('') + '</div>'
+            + AIRPORT.taxi.map(r => '<div class="transit-sched-row"><span>' + (r.zona[lang]||r.zona.en) + '</span>' + r.prezzi.map(p => '<span>' + euro(p) + '</span>').join('') + '</div>').join('')
+            + '</div></div><div class="transit-text">' + au.note + ' <a href="' + TAXI_URL + '" target="_blank" rel="noopener">' + au.link + ' \u2192</a></div></div></div>';
+    }
+
+    renderAirport();
+    html += '<div class="transit-divider"></div>';
     renderGroup('<span class="transit-badge" style="background:var(--pa);margin-right:4px">M</span>' + tu.metro, TRANSIT.metro.lines);
     html += '<div class="transit-divider"></div>';
     renderGroup('<span class="transit-badge" style="background:' + STATION_STYLE.FC.bg + ';color:' + STATION_STYLE.FC.fg + ';margin-right:4px">F</span>' + tu.funicolare, TRANSIT.funicolare.lines);

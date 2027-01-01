@@ -84,6 +84,8 @@
         .transit-sched-row { font-size:0.74rem; color:var(--ink); padding:2px 0; }
         .transit-sched-row span:not(:first-child) { font-weight:500; font-variant-numeric:tabular-nums; }
         .transit-freq { margin-top:6px; font-size:0.68rem; color:var(--ink-muted); display:flex; align-items:center; gap:5px; }
+        .transit-text { margin-top:7px; font-size:0.72rem; color:#555; line-height:1.5; } .transit-text a { color:inherit; }
+        .transit-taxi .transit-sched-head, .transit-taxi .transit-sched-row { grid-template-columns:1fr 3.5rem 3.5rem 3.5rem; }
         .transit-freq::before { content:""; display:block; width:6px; height:6px; border-radius:50%; background:var(--gold); flex-shrink:0; }
         .transit-tip { background:rgba(201,168,76,0.1); border:1px solid rgba(201,168,76,0.3); border-radius:10px; padding:10px 12px; margin-top:14px; font-size:0.72rem; color:#6B5B2E; line-height:1.55; }
         .transit-tip strong { display:block; font-size:0.6rem; letter-spacing:1.5px; text-transform:uppercase; color:var(--gold); margin-bottom:4px; }
