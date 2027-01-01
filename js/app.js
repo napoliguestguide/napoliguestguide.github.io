@@ -571,8 +571,8 @@ function renderTransit(lang) {
             + '</div></div><div class="transit-freq">' + au.freq + '</div>'
             + '<div class="transit-text">' + au.ticket + '</div><div class="transit-text"><strong>' + (AIRPORT.hotel[lang]||AIRPORT.hotel.en) + '</strong></div></div>';
         html += '<div class="transit-line">' + head(au.taxi, au.taxiSub)
-            + '<div class="transit-schedule"><div class="transit-sched-group transit-taxi"><div class="transit-sched-head"><span></span>' + au.cols.map(c => '<span>' + c + '</span>').join('') + '</div>'
-            + AIRPORT.taxi.map(r => '<div class="transit-sched-row"><span>' + (r.zona[lang]||r.zona.en) + '</span>' + r.prezzi.map(p => '<span>' + euro(p) + '</span>').join('') + '</div>').join('')
+            + '<div class="transit-schedule"><div class="transit-sched-group transit-taxi">'
+            + AIRPORT.taxi.map(r => '<div class="transit-sched-row"><span>' + (r.da[lang]||r.da.en) + ' \u2194 Hotel</span><span>' + euro(r.prezzo) + '</span></div>').join('')
             + '</div></div><div class="transit-text">' + au.note + ' <a href="' + TAXI_URL + '" target="_blank" rel="noopener">' + au.link + ' \u2192</a></div></div></div>';
     }
 

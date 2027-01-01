@@ -95,33 +95,34 @@ const AIRPORT = {
         { from:{ en:"Port (Molo Beverello)", it:"Porto (Molo Beverello)", fr:"Port (Molo Beverello)", es:"Puerto (Molo Beverello)", de:"Hafen (Molo Beverello)" }, first:"5:30", last:"23:35" },
         { from:{ en:"Central Station", it:"Stazione Centrale", fr:"Gare Centrale", es:"Estación Central", de:"Hauptbahnhof" }, first:"5:10", last:"23:50" },
     ],
-    taxi: [   // prezzi da Aeroporto, Stazione Centrale, Molo Beverello (valgono nei due sensi)
-        { zona:{ en:"Historic centre (ZTL)", it:"Centro Storico (ZTL)", fr:"Centre historique (ZTL)", es:"Centro histórico (ZTL)", de:"Altstadt (ZTL)" }, prezzi:["21,00","11,00","11,00"] },
-        { zona:{ en:"Teatro San Carlo", it:"Teatro San Carlo", fr:"Teatro San Carlo", es:"Teatro San Carlo", de:"Teatro San Carlo" }, prezzi:["24,00","15,50","11,00"] },
-        { zona:{ en:"Via Partenope / San Ferdinando hotels", it:"Via Partenope / alberghi San Ferdinando", fr:"Via Partenope / hôtels San Ferdinando", es:"Via Partenope / hoteles San Ferdinando", de:"Via Partenope / Hotels San Ferdinando" }, prezzi:["28,50","17,50","10,00"] },
+    // Prezzi da/per l'hotel: riga "Teatro San Carlo" del tariffario (24 € dall'aeroporto, confermato da Raffaele per entrambi gli hotel)
+    taxi: [
+        { da:{ en:"Airport", it:"Aeroporto", fr:"Aéroport", es:"Aeropuerto", de:"Flughafen" }, prezzo:"24,00" },
+        { da:{ en:"Central Station", it:"Stazione Centrale", fr:"Gare Centrale", es:"Estación Central", de:"Hauptbahnhof" }, prezzo:"15,50" },
+        { da:{ en:"Port (Molo Beverello)", it:"Porto (Molo Beverello)", fr:"Port (Molo Beverello)", es:"Puerto (Molo Beverello)", de:"Hafen (Molo Beverello)" }, prezzo:"11,00" },
     ],
     hotel: { en:"To the hotel: get off at Piazza Garibaldi and take Metro 1 to Toledo.", it:"Per l'hotel: scendi a Piazza Garibaldi e prendi la Metro 1 fino a Toledo.", fr:"Pour l'hôtel : descendez à Piazza Garibaldi et prenez le métro 1 jusqu'à Toledo.", es:"Para el hotel: baja en Piazza Garibaldi y toma el metro 1 hasta Toledo.", de:"Zum Hotel: an der Piazza Garibaldi aussteigen und mit der Metro 1 bis Toledo fahren." }
 };
 const AIRPORT_UI = {
     en: { title:"Airport", from:"from", first:"First", last:"Last", sub:"Airport · Central Station · Port", freq:"Every 15 min or so · 15 min to the station, 35 min to the port",
           ticket:"Ticket €5: machines at Arrivals, ANM GO app or contactless card. On board by card only, no cash. Ask for the “Ticket Unico Alibus” (also €5): valid 90 min, metro included.",
-          taxi:"Taxi: fixed fares", taxiSub:"Official City of Naples fares, per car", cols:["Airport","Station","Port"],
+          taxi:"Taxi: fixed fares", taxiSub:"Official City of Naples fares, per car", 
           note:"Ask for the “tariffa predeterminata” before you leave. Luggage, nights, holidays and radio call are included; tolls and the minivan (+€5) are not.", link:"Official fares (PDF)" },
     it: { title:"Aeroporto", from:"da", first:"Prima", last:"Ultima", sub:"Aeroporto · Stazione Centrale · Porto", freq:"Ogni 15 min circa · 15 min per la stazione, 35 min per il porto",
           ticket:"Biglietto 5 €: macchinette agli Arrivi, app ANM GO o carta contactless. A bordo solo con carta, niente contanti. Chiedi il «Ticket Unico Alibus» (sempre 5 €): vale 90 min, metro compresa.",
-          taxi:"Taxi: tariffe fisse", taxiSub:"Tariffe ufficiali del Comune di Napoli, per vettura", cols:["Aerop.","Stazione","Porto"],
+          taxi:"Taxi: tariffe fisse", taxiSub:"Tariffe ufficiali del Comune di Napoli, per vettura", 
           note:"Chiedi la «tariffa predeterminata» prima di partire. Bagagli, notte, festivi e chiamata radio taxi sono compresi; esclusi i pedaggi e il minivan (+5 €).", link:"Tariffe ufficiali (PDF)" },
     fr: { title:"Aéroport", from:"depuis", first:"Premier", last:"Dernier", sub:"Aéroport · Gare Centrale · Port", freq:"Toutes les 15 min environ · 15 min jusqu'à la gare, 35 min jusqu'au port",
           ticket:"Billet 5 € : distributeurs aux Arrivées, appli ANM GO ou carte sans contact. À bord par carte uniquement, pas d'espèces. Demandez le « Ticket Unico Alibus » (5 € aussi) : valable 90 min, métro compris.",
-          taxi:"Taxi : tarifs fixes", taxiSub:"Tarifs officiels de la Ville de Naples, par voiture", cols:["Aéroport","Gare","Port"],
+          taxi:"Taxi : tarifs fixes", taxiSub:"Tarifs officiels de la Ville de Naples, par voiture", 
           note:"Demandez la « tariffa predeterminata » avant le départ. Bagages, nuit, jours fériés et appel radio sont compris ; péages et minivan (+5 €) non compris.", link:"Tarifs officiels (PDF)" },
     es: { title:"Aeropuerto", from:"desde", first:"Primero", last:"Último", sub:"Aeropuerto · Estación Central · Puerto", freq:"Cada 15 min aprox. · 15 min a la estación, 35 min al puerto",
           ticket:"Billete 5 €: máquinas en Llegadas, app ANM GO o tarjeta contactless. A bordo solo con tarjeta, sin efectivo. Pide el «Ticket Unico Alibus» (también 5 €): vale 90 min, metro incluido.",
-          taxi:"Taxi: tarifas fijas", taxiSub:"Tarifas oficiales del Ayuntamiento de Nápoles, por vehículo", cols:["Aerop.","Estación","Puerto"],
+          taxi:"Taxi: tarifas fijas", taxiSub:"Tarifas oficiales del Ayuntamiento de Nápoles, por vehículo", 
           note:"Pide la «tariffa predeterminata» antes de salir. Equipaje, noche, festivos y llamada están incluidos; peajes y minivan (+5 €) no.", link:"Tarifas oficiales (PDF)" },
     de: { title:"Flughafen", from:"ab", first:"Erste", last:"Letzte", sub:"Flughafen · Hauptbahnhof · Hafen", freq:"Etwa alle 15 Min. · 15 Min. zum Bahnhof, 35 Min. zum Hafen",
           ticket:"Ticket 5 €: Automaten bei der Ankunft, App ANM GO oder kontaktlose Karte. An Bord nur mit Karte, kein Bargeld. Fragen Sie nach dem „Ticket Unico Alibus“ (auch 5 €): 90 Min. gültig, Metro inklusive.",
-          taxi:"Taxi: Festpreise", taxiSub:"Offizielle Tarife der Stadt Neapel, pro Fahrzeug", cols:["Flugh.","Bahnhof","Hafen"],
+          taxi:"Taxi: Festpreise", taxiSub:"Offizielle Tarife der Stadt Neapel, pro Fahrzeug", 
           note:"Vor der Abfahrt die „tariffa predeterminata“ verlangen. Gepäck, Nacht, Feiertage und Funkruf sind inklusive; Maut und Minivan (+5 €) nicht.", link:"Offizielle Tarife (PDF)" }
 };
 

@@ -272,7 +272,7 @@ Coordinate: `[40.844445798762386, 14.2496106966444]` (in `js/app.js` → `const 
 ## Trasporti (`data-transit.js`)
 
 - `TRANSIT` → dati linee metro/funicolare (orari, frequenze, chiusure)
-- `AIRPORT` / `AIRPORT_UI` → sezione Aeroporto in cima ai Trasporti (Alibus e taxi a tariffa fissa): fonti ufficiali anm.it/s/alibus e tariffario PDF del Comune (`TAXI_URL`); `AIRPORT.hotel` è il consiglio per arrivare a ciascun hotel, diverso nelle due guide
+- `AIRPORT` / `AIRPORT_UI` → sezione Aeroporto in cima ai Trasporti (Alibus e taxi a tariffa fissa): fonti ufficiali anm.it/s/alibus e tariffario PDF del Comune (`TAXI_URL`); `AIRPORT.hotel` è il consiglio per arrivare a ciascun hotel, diverso nelle due guide; taxi: 24 € dall'aeroporto per entrambi gli hotel (detto da Raffaele; riga "Teatro San Carlo")
 - Prezzi dei biglietti (`tip` in `TRANSIT_UI`): pagina ufficiale https://www.anm.it/s/biglietti-e-abbonamenti . La corsa singola vale UN viaggio (1,30 € bus/funicolari, 1,50 € metro); i 90 minuti sono solo il biglietto integrato (1,90 €)
 - La Linea 6 non va aggiunta ai Trasporti (scelta dell'utente)
 - `TRANSIT_UI` → etichette multilingua pannello trasporti
