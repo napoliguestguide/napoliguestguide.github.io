@@ -216,7 +216,7 @@ const POI_DATA = [
                 { tipo:{ en:"Reduced", it:"Ridotto", fr:"R\u00E9duit", es:"Reducido", de:"Ermäßigt" }, prezzo:"\u20AC2.50" },
                 { tipo:{ en:"Under 18 EU", it:"Under 18 UE", fr:"Moins de 18 ans UE", es:"Menores 18 UE", de:"Unter 18 (EU)" }, prezzo:"Free" }
             ],
-            note: { en:"Funicolare Centrale: \u20AC1.30 (integrated with ANM ticket)", it:"Funicolare Centrale: \u20AC1,30 (integrata con biglietto ANM)", fr:"Funiculaire Central\u00A0: \u20AC1,30 (int\u00E9gr\u00E9 au billet ANM)", es:"Funicular Central: \u20AC1,30 (integrado en billete ANM)", de:"Funicolare Centrale: 1,30 € (mit ANM-Ticket)" }
+            note: { en:"Funicolare Centrale: €1.30 per ride", it:"Funicolare Centrale: 1,30 € a corsa", fr:"Funiculaire Centrale : 1,30 € le trajet", es:"Funicular Centrale: 1,30 € por viaje", de:"Funicolare Centrale: 1,30 € pro Fahrt" }
         }
     },
     {

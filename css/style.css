@@ -89,6 +89,7 @@
         .transit-taxi .transit-sched-head, .transit-taxi .transit-sched-row { grid-template-columns:1fr 3.5rem 3.5rem 3.5rem; }
         .transit-freq::before { content:""; display:block; width:6px; height:6px; border-radius:50%; background:var(--gold); flex-shrink:0; }
         .transit-tip { background:rgba(201,168,76,0.1); border:1px solid rgba(201,168,76,0.3); border-radius:10px; padding:10px 12px; margin-top:14px; font-size:0.72rem; color:#6B5B2E; line-height:1.55; }
+        .transit-tip b { font-weight:600; }
         .transit-tip strong { display:block; font-size:0.6rem; letter-spacing:1.5px; text-transform:uppercase; color:var(--gold); margin-bottom:4px; }
         .transit-divider { height:1px; background:#E0D8CC; margin:16px 0; }
         #poi-list { flex:1; overflow-y:auto; padding:8px 0; }

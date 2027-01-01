@@ -108,6 +108,7 @@
         .transit-taxi .transit-sched-head, .transit-taxi .transit-sched-row { grid-template-columns:1fr 3.5rem 3.5rem 3.5rem; }
         .transit-freq::before { content:""; display:block; width:6px; height:6px; border-radius:50%; background:var(--gold); flex-shrink:0; }
         .transit-tip { background:rgba(201,168,76,0.1); border:1px solid rgba(201,168,76,0.3); border-radius:10px; padding:10px 12px; margin-top:14px; font-size:0.72rem; color:#6B5B2E; line-height:1.55; }
+        .transit-tip b { font-weight:600; }
         .transit-tip strong { display:block; font-size:0.6rem; letter-spacing:1.5px; text-transform:uppercase; color:var(--gold); margin-bottom:4px; }
         .transit-divider { height:1px; background:#E0D8CC; margin:16px 0; }
         #poi-list { flex:1; overflow-y:auto; padding:8px 0; }
@@ -1195,7 +1196,7 @@ const POI_DATA = [
                 { tipo:{ en:"Reduced", it:"Ridotto", fr:"R\u00E9duit", es:"Reducido", de:"Ermäßigt" }, prezzo:"\u20AC2.50" },
                 { tipo:{ en:"Under 18 EU", it:"Under 18 UE", fr:"Moins de 18 ans UE", es:"Menores 18 UE", de:"Unter 18 (EU)" }, prezzo:"Free" }
             ],
-            note: { en:"Funicolare Centrale: \u20AC1.30 (integrated with ANM ticket)", it:"Funicolare Centrale: \u20AC1,30 (integrata con biglietto ANM)", fr:"Funiculaire Central\u00A0: \u20AC1,30 (int\u00E9gr\u00E9 au billet ANM)", es:"Funicular Central: \u20AC1,30 (integrado en billete ANM)", de:"Funicolare Centrale: 1,30 € (mit ANM-Ticket)" }
+            note: { en:"Funicolare Centrale: €1.30 per ride", it:"Funicolare Centrale: 1,30 € a corsa", fr:"Funiculaire Centrale : 1,30 € le trajet", es:"Funicular Centrale: 1,30 € por viaje", de:"Funicolare Centrale: 1,30 € pro Fahrt" }
         }
     },
     {
@@ -2126,12 +2127,13 @@ const AIRPORT_UI = {
           note:"Vor der Abfahrt die „tariffa predeterminata“ verlangen. Gepäck, Nacht, Feiertage und Funkruf sind inklusive; Maut und Minivan (+5 €) nicht.", link:"Offizielle Tarife (PDF)" }
 };
 
+// tip: prezzi da https://www.anm.it/s/biglietti-e-abbonamenti (controllati il 1° gennaio 2027)
 const TRANSIT_UI = {
-    en: { from:"from", metro:"Metro", funicolare:"Funiculars", first:"First", last:"Last", freq:"Frequency", tipTitle:"\uD83C\uDFAB Tickets & Fares", tip:"Single ticket (ANM): \u20AC1.30 \u00B7 valid 90 min on all lines. Daily pass: \u20AC4.50. Weekly: \u20AC15.80. Available at stations, tobacconists and ANM app." },
-    it: { from:"da", metro:"Metro", funicolare:"Funicolari", first:"Prima", last:"Ultima", freq:"Frequenza", tipTitle:"\uD83C\uDFAB Biglietti & Tariffe", tip:"Biglietto singolo (ANM): \u20AC1,30 \u00B7 valido 90 min su tutte le linee. Giornaliero: \u20AC4,50. Settimanale: \u20AC15,80. Disponibile alle stazioni, tabaccherie e app ANM." },
-    fr: { from:"depuis", metro:"M\u00E9tro", funicolare:"Funiculaires", first:"Premier", last:"Dernier", freq:"Fr\u00E9quence", tipTitle:"\uD83C\uDFAB Billets & Tarifs", tip:"Billet simple (ANM)\u00A0: \u20AC1,30 \u00B7 valable 90 min sur toutes les lignes. Journalier\u00A0: \u20AC4,50. Hebdomadaire\u00A0: \u20AC15,80. Disponible aux stations, bureaux de tabac et app ANM." },
-    es: { from:"desde", metro:"Metro", funicolare:"Funiculares", first:"Primero", last:"\u00DAltimo", freq:"Frecuencia", tipTitle:"\uD83C\uDFAB Billetes & Tarifas", tip:"Billete sencillo (ANM): \u20AC1,30 \u00B7 v\u00E1lido 90 min en todas las l\u00EDneas. Bono diario: \u20AC4,50. Semanal: \u20AC15,80. Disponible en estaciones, estancos y app ANM." },
-    de: { from:"ab", metro:"Metro", funicolare:"Standseilbahnen", first:"Erste", last:"Letzte", freq:"Takt", tipTitle:"\uD83C\uDFAB Tickets & Preise", tip:"Einzelticket (ANM): 1,30 € · 90 Min. gültig auf allen Linien. Tageskarte: 4,50 €. Wochenkarte: 15,80 €. Erhältlich in Bahnhöfen, Tabakläden und in der ANM-App." }
+    en: { from:"from", metro:"Metro", funicolare:"Funiculars", first:"First", last:"Last", freq:"Frequency", tipTitle:"\uD83C\uDFAB Tickets & Fares", tip:"<b>Single ride</b> (one trip, one vehicle): bus and funiculars €1.30 · Metro 1 and 6 €1.50<br><b>90 minutes</b>, all companies, Metro 2 included: €1.90<br><b>Day ticket</b> (until midnight): ANM only €4.50 · all companies €5.70<br><b>7 days</b>: ANM only €13.50 · all companies €16.20<br>At stations, tobacconists, on the ANM GO app, or contactless card at enabled gates. Not valid on the Alibus." },
+    it: { from:"da", metro:"Metro", funicolare:"Funicolari", first:"Prima", last:"Ultima", freq:"Frequenza", tipTitle:"\uD83C\uDFAB Biglietti & Tariffe", tip:"<b>Corsa singola</b> (un solo viaggio, un solo mezzo): bus e funicolari 1,30 € · Metro 1 e 6 1,50 €<br><b>90 minuti</b>, tutte le aziende, anche Metro 2: 1,90 €<br><b>Giornaliero</b> (fino a mezzanotte): solo ANM 4,50 € · tutte le aziende 5,70 €<br><b>7 giorni</b>: solo ANM 13,50 € · tutte le aziende 16,20 €<br>In stazione, in tabaccheria, con l'app ANM GO o con carta contactless ai tornelli abilitati. Non valgono sull'Alibus." },
+    fr: { from:"depuis", metro:"M\u00E9tro", funicolare:"Funiculaires", first:"Premier", last:"Dernier", freq:"Fr\u00E9quence", tipTitle:"\uD83C\uDFAB Billets & Tarifs", tip:"<b>Trajet simple</b> (un seul trajet, un seul véhicule) : bus et funiculaires 1,30 € · métro 1 et 6 1,50 €<br><b>90 minutes</b>, toutes les compagnies, métro 2 compris : 1,90 €<br><b>Journée</b> (jusqu'à minuit) : ANM seule 4,50 € · toutes les compagnies 5,70 €<br><b>7 jours</b> : ANM seule 13,50 € · toutes les compagnies 16,20 €<br>En station, au bureau de tabac, sur l'appli ANM GO ou par carte sans contact aux portiques équipés. Non valables sur l'Alibus." },
+    es: { from:"desde", metro:"Metro", funicolare:"Funiculares", first:"Primero", last:"\u00DAltimo", freq:"Frecuencia", tipTitle:"\uD83C\uDFAB Billetes & Tarifas", tip:"<b>Viaje sencillo</b> (un solo viaje, un solo vehículo): bus y funiculares 1,30 € · metro 1 y 6 1,50 €<br><b>90 minutos</b>, todas las compañías, metro 2 incluido: 1,90 €<br><b>Día</b> (hasta medianoche): solo ANM 4,50 € · todas las compañías 5,70 €<br><b>7 días</b>: solo ANM 13,50 € · todas las compañías 16,20 €<br>En estaciones, estancos, con la app ANM GO o con tarjeta contactless en los tornos habilitados. No valen en el Alibus." },
+    de: { from:"ab", metro:"Metro", funicolare:"Standseilbahnen", first:"Erste", last:"Letzte", freq:"Takt", tipTitle:"\uD83C\uDFAB Tickets & Preise", tip:"<b>Einzelfahrt</b> (eine Fahrt, ein Verkehrsmittel): Bus und Standseilbahnen 1,30 € · Metro 1 und 6 1,50 €<br><b>90 Minuten</b>, alle Betreiber, auch Metro 2: 1,90 €<br><b>Tageskarte</b> (bis Mitternacht): nur ANM 4,50 € · alle Betreiber 5,70 €<br><b>7 Tage</b>: nur ANM 13,50 € · alle Betreiber 16,20 €<br>An Stationen, in Tabakläden, in der App ANM GO oder mit kontaktloser Karte an den entsprechenden Sperren. Nicht gültig im Alibus." }
 };
 
 // ── TRANSIT STATIONS ON MAP ───────────────────────────────────────────────────
